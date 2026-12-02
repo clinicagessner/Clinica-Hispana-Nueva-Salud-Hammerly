@@ -14,6 +14,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 138 — cambios del 2026-11-26 (TikTok y Yelp en el pie)  📨 ENVIADA 02/12/2026
 
+- [ ] https://www.clinicahispananhammerly.com/blog/diabetes-sin-sintomas-chequeo-a-tiempo  — cambiada 2026-12-02 (post del blog semanal)
+- [ ] https://www.clinicahispananhammerly.com/en/blog/diabetes-sin-sintomas-chequeo-a-tiempo  — cambiada 2026-12-02 (post del blog semanal)
 - [ ] https://www.clinicahispananhammerly.com/  — cambiada 2026-11-26
 - [ ] https://www.clinicahispananhammerly.com/en  — cambiada 2026-11-26
 - [ ] https://www.clinicahispananhammerly.com/services/electrocardiograma  — cambiada 2026-11-27
@@ -22,8 +24,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananhammerly.com/en/services/examen-dot  — cambiada 2026-11-27
 - [ ] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-11-27
 - [ ] https://www.clinicahispananhammerly.com/en/services/salud-hombre  — cambiada 2026-11-27
-- [ ] https://www.clinicahispananhammerly.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-27
-- [ ] https://www.clinicahispananhammerly.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-27
 
 ## Tanda 144 — cambios del 2026-11-27 (limpieza §9)
 
@@ -66,6 +66,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispananhammerly.com/services/prueba-embarazo  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/services/suturas-heridas  — cambiada 2026-12-01
+
+## Tanda 157 — cambios del 2026-12-02 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispananhammerly.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
+- [ ] https://www.clinicahispananhammerly.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 
 ## Tanda 156
 
