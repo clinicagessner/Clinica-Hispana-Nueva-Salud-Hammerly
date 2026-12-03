@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmai
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 138 — cambios del 2026-11-26 (TikTok y Yelp en el pie)  📨 ENVIADA 03/12/2026
+## Tanda 138 — cambios del 2026-11-26 (TikTok y Yelp en el pie)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicahispananhammerly.com/blog/diabetes-sin-sintomas-chequeo-a-tiempo  — cambiada 2026-12-02 (post del blog semanal)
-- [ ] https://www.clinicahispananhammerly.com/en/blog/diabetes-sin-sintomas-chequeo-a-tiempo  — cambiada 2026-12-02 (post del blog semanal)
-- [ ] https://www.clinicahispananhammerly.com/  — cambiada 2026-11-26
-- [ ] https://www.clinicahispananhammerly.com/en  — cambiada 2026-11-26
-- [ ] https://www.clinicahispananhammerly.com/services/electrocardiograma  — cambiada 2026-11-27
-- [ ] https://www.clinicahispananhammerly.com/en/services/electrocardiograma  — cambiada 2026-11-27
-- [ ] https://www.clinicahispananhammerly.com/services/examen-dot  — cambiada 2026-11-27
-- [ ] https://www.clinicahispananhammerly.com/en/services/examen-dot  — cambiada 2026-11-27
-- [ ] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-11-27
-- [ ] https://www.clinicahispananhammerly.com/en/services/salud-hombre  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/blog/diabetes-sin-sintomas-chequeo-a-tiempo  — cambiada 2026-12-02 (post del blog semanal)
+- [x] https://www.clinicahispananhammerly.com/en/blog/diabetes-sin-sintomas-chequeo-a-tiempo  — cambiada 2026-12-02 (post del blog semanal)
+- [x] https://www.clinicahispananhammerly.com/  — cambiada 2026-11-26
+- [x] https://www.clinicahispananhammerly.com/en  — cambiada 2026-11-26
+- [x] https://www.clinicahispananhammerly.com/services/electrocardiograma  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/en/services/electrocardiograma  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/services/examen-dot  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/en/services/examen-dot  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/en/services/salud-hombre  — cambiada 2026-11-27
 
 ## Tanda 144 — cambios del 2026-11-27 (limpieza §9)
 
