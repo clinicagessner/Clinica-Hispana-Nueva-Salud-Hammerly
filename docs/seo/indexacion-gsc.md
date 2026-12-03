@@ -6,13 +6,13 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-02; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 84 de 106 URLs del sitemap indexadas · 22 sin indexar (11 descubierta sin indexar · 6 desconocida · 5 rastreada sin indexar).
+**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 84 de 108 URLs del sitemap indexadas · 24 sin indexar (11 descubierta sin indexar · 6 desconocida · 5 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 138 — cambios del 2026-11-26 (TikTok y Yelp en el pie)  📨 ENVIADA 02/12/2026
+## Tanda 138 — cambios del 2026-11-26 (TikTok y Yelp en el pie)  📨 ENVIADA 03/12/2026
 
 - [ ] https://www.clinicahispananhammerly.com/blog/diabetes-sin-sintomas-chequeo-a-tiempo  — cambiada 2026-12-02 (post del blog semanal)
 - [ ] https://www.clinicahispananhammerly.com/en/blog/diabetes-sin-sintomas-chequeo-a-tiempo  — cambiada 2026-12-02 (post del blog semanal)
@@ -72,7 +72,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananhammerly.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 - [ ] https://www.clinicahispananhammerly.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 
-## Tanda 156
+## Tanda 158
 
 - [ ] https://www.clinicahispananhammerly.com/services/examen-alcohol-drogas  — cambiada 2026-10-07 · rastreada 2026-10-04 · indexada · 66 impr.
 - [ ] https://www.clinicahispananhammerly.com/services/extraccion-implantes  — cambiada 2026-10-07 · rastreada 2026-08-06 · indexada · pedida 2026-10-05 · 34 impr.
