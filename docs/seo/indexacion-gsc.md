@@ -6,27 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 84 de 108 URLs del sitemap indexadas · 24 sin indexar (11 descubierta sin indexar · 6 desconocida · 5 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 84 de 108 URLs del sitemap indexadas · 24 sin indexar (11 descubierta sin indexar · 6 desconocida · 5 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 144 — cambios del 2026-11-27 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
-
-- [x] https://www.clinicahispananhammerly.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/blog/arandano-agua-remedios-caseros-infeccion-urinaria  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/en/blog/arandano-agua-remedios-caseros-infeccion-urinaria  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/blog/adultos-mayores-gripe-senales-familia  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/en/blog/adultos-mayores-gripe-senales-familia  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-27
-- [x] https://www.clinicahispananhammerly.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-27
-
-## Tanda 153 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
+## Tanda 153 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 05/12/2026
 
 - [ ] https://www.clinicahispananhammerly.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
@@ -35,12 +22,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananhammerly.com/en/services/tiroides  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/blog  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/blog  — cambiada 2026-12-01
-
-## Tanda 154 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
-
 - [ ] https://www.clinicahispananhammerly.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/services/anticonceptivos  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/services/examen-heces  — cambiada 2026-12-01
+
+## Tanda 154 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
+
 - [ ] https://www.clinicahispananhammerly.com/en/services/examenes-sangre  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/services/ginecologia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/services/prueba-tuberculosis  — cambiada 2026-12-01
@@ -285,6 +272,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananhammerly.com/en/services/examen-dot  — cambiada 2026-11-27
 - [x] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-11-27
 - [x] https://www.clinicahispananhammerly.com/en/services/salud-hombre  — cambiada 2026-11-27
+
+## Tanda 144 — cambios del 2026-11-27 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.clinicahispananhammerly.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/blog/arandano-agua-remedios-caseros-infeccion-urinaria  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/en/blog/arandano-agua-remedios-caseros-infeccion-urinaria  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/blog/adultos-mayores-gripe-senales-familia  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/en/blog/adultos-mayores-gripe-senales-familia  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-27
+- [x] https://www.clinicahispananhammerly.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-27
 
 ## Tanda 149 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
 
