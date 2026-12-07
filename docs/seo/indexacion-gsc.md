@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 153 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 06/12/2026
+## Tanda 153 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.clinicahispananhammerly.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/en/services/condiciones-cronicas  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/en/services/alergias  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/en/services/tiroides  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/blog  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/en/blog  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/en/services/anticonceptivos  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananhammerly.com/en/services/examen-heces  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/services/condiciones-cronicas  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/services/alergias  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/services/tiroides  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/blog  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/blog  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/services/anticonceptivos  — cambiada 2026-12-01
+- [x] https://www.clinicahispananhammerly.com/en/services/examen-heces  — cambiada 2026-12-01
 
 ## Tanda 154 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
 
