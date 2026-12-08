@@ -23,18 +23,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananhammerly.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 - [ ] https://www.clinicahispananhammerly.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 
-## Tanda 159 — cambios del 2026-12-08 (análisis diario: exámenes de sangre (título y meta) y referencias con la fórmula única)  📨 ENVIADA 08/12/2026
+## Tanda 159 — cambios del 2026-12-08 (análisis diario: exámenes de sangre (título y meta) y referencias con la fórmula única)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
 
-- [ ] https://www.clinicahispananhammerly.com/services/examenes-sangre  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/en/services/examenes-sangre  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/services/tiroides  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/en/services/tiroides  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/services/ultrasonido  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/en/services/ultrasonido  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/blog/mitos-verdades-ultrasonido-seguro-duele  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/en/blog/mitos-verdades-ultrasonido-seguro-duele  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/services/examen-fisico-escolar  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/en/services/examen-fisico-escolar  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/services/examenes-sangre  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/services/examenes-sangre  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/services/tiroides  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/services/tiroides  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/services/ultrasonido  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/services/ultrasonido  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/blog/mitos-verdades-ultrasonido-seguro-duele  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/blog/mitos-verdades-ultrasonido-seguro-duele  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/services/examen-fisico-escolar  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/services/examen-fisico-escolar  — cambiada 2026-12-08
 
 ## Tanda 160 — cambios del 2026-12-08 (referencias con la fórmula única (resto))
 
