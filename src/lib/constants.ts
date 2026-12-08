@@ -1214,16 +1214,16 @@ Men who work daytime hours can find evening appointments at our Hammerly Blvd of
     highlighted: true,
     title: "Exámenes de Sangre | Laboratorio",
     titleEn: "Blood Tests | Lab",
-    metaTitle: "Exámenes de Sangre en Houston | Laboratorio",
-    metaTitleEn: "Blood Tests in Houston | Lab",
+    metaTitle: "Exámenes de Sangre Cerca de Mí, sin Cita en Houston",
+    metaTitleEn: "Blood Tests Near Me, Walk-In Lab in Houston",
     shortDescription:
       "Análisis de sangre completos con resultados rápidos e interpretación en español, sin cita previa.",
     shortDescriptionEn:
       "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
     description:
-      "Exámenes de sangre en Houston, TX: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles.",
+      "Análisis y exámenes de sangre cerca de ti en Spring Branch, Houston: biometría, química, glucosa, colesterol y tiroides. Sin cita y en español.",
     descriptionEn:
-      "Blood tests in Houston, TX: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, with affordable pricing.",
+      "Blood work near you in Spring Branch, Houston: CBC, chemistry, glucose, cholesterol and thyroid tests. Walk-in, in Spanish or English.",
     keywords: [
       "examenes de sangre houston",
       "analisis de sangre houston",
