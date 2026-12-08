@@ -76,7 +76,7 @@ And yes, you can bring your partner or a relative to watch the baby on the scree
 - When there's more tissue around the belly, sound has farther to travel and the picture can lose sharpness.
 - A scan shows **shape, size and whether something is fluid or solid**, but it often can't say exactly what a spot is.
 
-So our clinic's medical team reads the images alongside your symptoms, and sometimes the next step is [blood work](/en/services/examenes-sangre) or a different test. If a finding calls for it, the team guides the referral to a specialist. Nobody honest will tell you a sonogram "rules out anything."
+So our clinic's medical team reads the images alongside your symptoms, and sometimes the next step is [blood work](/en/services/examenes-sangre) or a different test. If something shows up, there's a specialist referral when results call for it. Nobody honest will tell you a sonogram "rules out anything."
 
 ## Myth 7: "A normal result means nothing is wrong"
 

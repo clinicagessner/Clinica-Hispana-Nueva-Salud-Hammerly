@@ -10,7 +10,7 @@ export const SERVICES_LAST_REVIEWED = "2026-10-07";
 /** Excepciones posteriores a la revisión base (slug → fecha ISO). */
 export const SERVICE_DATES: Record<string, string> = {
   "condiciones-cronicas": "2026-10-15",
-  "tiroides": "2026-10-15",
+  "tiroides": "2026-12-08",
   "ginecologia": "2026-11-21",
   "alergias": "2026-10-15",
   "enfermedades-respiratorias": "2026-10-15",

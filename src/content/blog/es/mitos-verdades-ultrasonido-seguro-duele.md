@@ -76,7 +76,7 @@ Y sí, puedes venir acompañada para que tu pareja o un familiar vean al bebé e
 - En personas con más tejido en el abdomen, el sonido tiene que viajar más y la imagen puede perder nitidez.
 - El ultrasonido muestra **formas, tamaños y si algo es líquido o sólido**, pero muchas veces no dice qué es exactamente una lesión.
 
-Por eso el equipo médico de la clínica lee las imágenes junto con tus síntomas, y a veces el siguiente paso es un [análisis de sangre](/services/examenes-sangre) u otro estudio. Si el hallazgo lo pide, se orienta la referencia al especialista.
+Por eso el equipo médico de la clínica lee las imágenes junto con tus síntomas, y a veces el siguiente paso es un [análisis de sangre](/services/examenes-sangre) u otro estudio. Si aparece algo, hay referencia al especialista cuando el resultado lo requiere.
 
 ## Mito 7: "Si salió normal, ya no tengo nada"
 

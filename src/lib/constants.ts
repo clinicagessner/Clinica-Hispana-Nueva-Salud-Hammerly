@@ -416,7 +416,7 @@ La **TSH** es la hormona con la que el cerebro le ordena a la tiroides que produ
 3. Tras un periodo de prueba, repites el análisis para comprobar si la dosis se quedó corta o se pasó.
 4. Una vez estable, los controles se espacian y te avisamos cuándo te toca el siguiente.
 
-Si en la consulta aparece un nódulo u otro hallazgo que necesita más estudio, se orienta la referencia al especialista como parte del seguimiento. Como la tiroides suele convivir con otras condiciones, puedes revisar en la misma visita tu glucosa y tu colesterol dentro del [control de condiciones crónicas](/services/condiciones-cronicas) o ampliar tus [análisis de sangre](/services/examenes-sangre).
+Si en la consulta aparece un nódulo u otro hallazgo que necesita más estudio, hay referencia al especialista cuando el resultado lo requiere, como parte del seguimiento. Como la tiroides suele convivir con otras condiciones, puedes revisar en la misma visita tu glucosa y tu colesterol dentro del [control de condiciones crónicas](/services/condiciones-cronicas) o ampliar tus [análisis de sangre](/services/examenes-sangre).
 
 Nuestra sede de Hammerly Blvd recibe pacientes de tiroides los siete días de la semana, también por la tarde.`,
     longDescriptionEn: `The thyroid visit at Clínica Hispana Nueva Salud Hammerly in Spring Branch is meant to find out whether that small gland in your neck is working too hard or not hard enough. It's for adults in Houston dealing with unexplained tiredness, weight shifts or mood changes, and for people already on thyroid medication who need it reviewed.
@@ -436,7 +436,7 @@ When the gland falls short (**hypothyroidism**), your whole body seems to run in
 3. After a trial period you repeat the test to see whether the dose falls short or overshoots.
 4. Once you're stable, checks are spaced out and we remind you when the next one is due.
 
-If the exam turns up a nodule or another finding that needs a closer look, a referral to the right specialist is arranged as part of your follow-up. Because thyroid issues often travel with other conditions, you can also check your glucose and cholesterol through [chronic condition care](/en/services/condiciones-cronicas) or expand your [blood work](/en/services/examenes-sangre).
+If the exam turns up a nodule or another finding that needs a closer look, there's a specialist referral when results call for it, as part of your follow-up. Because thyroid issues often travel with other conditions, you can also check your glucose and cholesterol through [chronic condition care](/en/services/condiciones-cronicas) or expand your [blood work](/en/services/examenes-sangre).
 
 Our Hammerly Blvd office sees thyroid patients seven days a week, evenings included.`,
   },
@@ -693,7 +693,7 @@ Es frecuente descubrirlo justo al llenar los papeles. Revisamos el registro cont
 
 ## ¿Qué pasa si el chequeo encuentra algo?
 
-La mayoría de los niños sale con el formulario firmado y listo. Si aparece un soplo, una presión más alta de lo esperado o una molestia al hacer ejercicio, el equipo puede pedir un [electrocardiograma](/services/electrocardiograma) en la clínica o, si el resultado lo requiere, se orienta la referencia al especialista antes de autorizar el deporte. Lo importante es que tu hijo juegue seguro.
+La mayoría de los niños sale con el formulario firmado y listo. Si aparece un soplo, una presión más alta de lo esperado o una molestia al hacer ejercicio, el equipo puede pedir un [electrocardiograma](/services/electrocardiograma) en la clínica y, antes de autorizar el deporte, hay referencia al especialista cuando el resultado lo requiere. Lo importante es que tu hijo juegue seguro.
 
 Las tardes entre semana y los sábados en Hammerly Blvd son buen momento para traer a los muchachos sin faltar a clases.`,
     longDescriptionEn: `The school and sports physical at Clínica Hispana Nueva Salud Hammerly in Spring Branch checks that your child is ready to learn, join a team or head off to camp. We do it for kids and teens across Houston and fill out the form the school, league or coach asked you for.
@@ -718,7 +718,7 @@ It often comes up right when you're filling out the paperwork. We go over the re
 
 ## What happens if the physical turns something up?
 
-Most kids walk out with a signed form ready to go. If there's a heart murmur, higher-than-expected blood pressure or discomfort during exercise, the team may order an [EKG](/en/services/electrocardiograma) at the clinic or, when the result calls for it, arrange a referral to the right specialist before clearing them for sports. What matters is that your child plays safely.
+Most kids walk out with a signed form ready to go. If there's a heart murmur, higher-than-expected blood pressure or discomfort during exercise, the team may order an [EKG](/en/services/electrocardiograma) at the clinic and, before clearing them for sports, there's a specialist referral when results call for it. What matters is that your child plays safely.
 
 Weekday evenings and Saturdays at our Hammerly Blvd clinic are a good time to bring the kids in without missing class.`,
   },
@@ -1052,7 +1052,7 @@ At Hammerly Blvd we see you in Spanish or English, Sundays included.`,
 
 ## ¿Cómo se ubica el implante antes de retirarlo?
 
-El equipo médico de la clínica palpa la parte interna del brazo para encontrar la varilla y marcar sus dos extremos. En la gran mayoría de los casos se siente bajo la piel sin problema. Si no se logra tocar, porque quedó muy profundo o se movió, te explicamos qué estudio hace falta y se orienta la referencia al especialista para retirarlo con seguridad.
+El equipo médico de la clínica palpa la parte interna del brazo para encontrar la varilla y marcar sus dos extremos. En la gran mayoría de los casos se siente bajo la piel sin problema. Si no se logra tocar, porque quedó muy profundo o se movió, te explicamos qué estudio hace falta y, para retirarlo con seguridad, hay referencia al especialista cuando el resultado lo requiere.
 
 ## ¿Qué pasos tiene el procedimiento?
 
@@ -1078,7 +1078,7 @@ Para el retiro, ven a Hammerly Blvd con una blusa de manga corta; no necesitas c
 
 ## How is the implant located before removal?
 
-The clinic's medical team feels along the inner arm to find the rod and mark both ends. In the vast majority of cases it's easy to feel under the skin. If it can't be felt, because it sits deep or has shifted, we explain which test is needed and arrange a referral to the right specialist so it can be removed safely.
+The clinic's medical team feels along the inner arm to find the rod and mark both ends. In the vast majority of cases it's easy to feel under the skin. If it can't be felt, because it sits deep or has shifted, we explain which test is needed and, so it can be removed safely, there's a specialist referral when results call for it.
 
 ## What are the steps of the procedure?
 
@@ -1267,7 +1267,7 @@ Te sientas, se limpia la piel del brazo y se toma la muestra con una aguja fina 
 
 ## ¿Qué pasa cuando llegan los números?
 
-Te avisamos cuando estén listos y el equipo médico de la clínica revisa contigo cada valor que salió alto o bajo, con palabras sencillas. Si tienes diabetes o presión alta, esos datos sirven para ajustar tu plan de [condiciones crónicas](/services/condiciones-cronicas). Si algún valor amerita ir más allá de la clínica, te ayudamos con la referencia al especialista indicado.
+Te avisamos cuando estén listos y el equipo médico de la clínica revisa contigo cada valor que salió alto o bajo, con palabras sencillas. Si tienes diabetes o presión alta, esos datos sirven para ajustar tu plan de [condiciones crónicas](/services/condiciones-cronicas). Si algún valor amerita ir más allá de la clínica, hay referencia al especialista cuando el resultado lo requiere.
 
 ## Análisis de sangre cerca de ti, sin cita
 
@@ -1293,7 +1293,7 @@ You sit down, the skin on your arm is cleaned and the sample is taken with a thi
 
 ## What happens once the numbers come in?
 
-We let you know when they're ready, and the clinic's medical team goes over every value that came out high or low with you in plain language. If you live with diabetes or high blood pressure, those numbers help adjust your [chronic conditions](/en/services/condiciones-cronicas) plan. When a result needs a closer look, we guide the referral to the right specialist.
+We let you know when they're ready, and the clinic's medical team goes over every value that came out high or low with you in plain language. If you live with diabetes or high blood pressure, those numbers help adjust your [chronic conditions](/en/services/condiciones-cronicas) plan. When a value needs a closer look, there's a specialist referral when results call for it.
 
 ## Blood work near you, no appointment
 
@@ -1463,7 +1463,7 @@ Cuéntale al equipo médico si tomaste antibióticos, laxantes, antiácidos o me
 
 ## ¿Qué sigue si aparece un parásito o una infección?
 
-Te avisamos cuando el resultado esté listo y el equipo médico te indica el tratamiento; con algunos parásitos se trata también a quienes viven contigo. Si hay sangre oculta o el dolor continúa, se puede completar el estudio con [exámenes de sangre](/services/examenes-sangre) o un [ultrasonido](/services/ultrasonido), y si hace falta se orienta la referencia al especialista.
+Te avisamos cuando el resultado esté listo y el equipo médico te indica el tratamiento; con algunos parásitos se trata también a quienes viven contigo. Si hay sangre oculta o el dolor continúa, se puede completar el estudio con [exámenes de sangre](/services/examenes-sangre) o un [ultrasonido](/services/ultrasonido), y hay referencia al especialista cuando el resultado lo requiere.
 
 Puedes dejar el frasco en Hammerly Blvd cualquier día de la semana, también el domingo por la tarde.`,
     longDescriptionEn: `The stool test at Clínica Hispana Nueva Salud Hammerly checks a small sample of your bowel movement for parasites, bacteria, hidden blood and other clues about what's going on in your gut. Families in Spring Branch bring it in when a child or adult has lingering diarrhea, stomach cramps that keep returning or bowel habits that suddenly changed.
@@ -1489,7 +1489,7 @@ Let the medical team know if you've taken antibiotics, laxatives, antacids or de
 
 ## What comes next if a parasite or infection shows up?
 
-We let you know when the result is ready and the medical team prescribes the treatment; with some parasites the people you live with are treated too. If there's hidden blood or the pain keeps going, the workup can continue with [blood tests](/en/services/examenes-sangre) or an [ultrasound](/en/services/ultrasonido), and when needed we guide the referral to a specialist.
+We let you know when the result is ready and the medical team prescribes the treatment; with some parasites the people you live with are treated too. If there's hidden blood or the pain keeps going, the workup can continue with [blood tests](/en/services/examenes-sangre) or an [ultrasound](/en/services/ultrasonido), and there's a specialist referral when results call for it.
 
 You can drop off the container on Hammerly Blvd any day of the week, Sunday afternoons included.`,
   },
@@ -1999,7 +1999,7 @@ Te acuestas en la camilla y se pone un gel frío sobre la piel. Después se desl
 
 ## ¿Qué pasa después de las imágenes?
 
-El equipo médico de la clínica te explica lo que se ve y cómo encaja con tus síntomas. A veces el ultrasonido confirma una sospecha, como piedras en la vesícula, y otras veces abre la puerta a más pruebas. Si el estudio es por [prueba de embarazo](/services/prueba-embarazo) positiva o por molestias ginecológicas, el seguimiento continúa en [ginecología](/services/ginecologia). Si el hallazgo pide más estudio, se orienta la referencia al especialista.
+El equipo médico de la clínica te explica lo que se ve y cómo encaja con tus síntomas. A veces el ultrasonido confirma una sospecha, como piedras en la vesícula, y otras veces abre la puerta a más pruebas. Si el estudio es por [prueba de embarazo](/services/prueba-embarazo) positiva o por molestias ginecológicas, el seguimiento continúa en [ginecología](/services/ginecologia). Si el hallazgo pide más estudio, hay referencia al especialista cuando el resultado lo requiere.
 
 ¿Te pidieron ayuno? Llega temprano a Hammerly Blvd: abrimos a las 9 AM todos los días.`,
     longDescriptionEn: `Ultrasound at Clínica Hispana Nueva Salud Hammerly uses sound waves to look inside organs such as the liver, gallbladder, kidneys, uterus or thyroid. We do it at our Spring Branch clinic in Houston for adults with pain or symptoms that need a closer look and for pregnant women keeping track of their baby.
@@ -2021,7 +2021,7 @@ You lie on the exam table and a cool gel goes on your skin. Then a small handhel
 
 ## What happens after the images?
 
-The clinic's medical team explains what the images show and how they fit your symptoms. Sometimes the ultrasound confirms a suspicion, like gallstones, and other times it leads to more tests. If the scan follows a positive [pregnancy test](/en/services/prueba-embarazo) or gynecological symptoms, follow-up continues in [gynecology](/en/services/ginecologia). If a finding needs more study, we guide the referral to a specialist.
+The clinic's medical team explains what the images show and how they fit your symptoms. Sometimes the ultrasound confirms a suspicion, like gallstones, and other times it leads to more tests. If the scan follows a positive [pregnancy test](/en/services/prueba-embarazo) or gynecological symptoms, follow-up continues in [gynecology](/en/services/ginecologia). If a finding needs more study, there's a specialist referral when results call for it.
 
 Told to fast? Get to Hammerly Blvd early: our doors open at 9 AM every day.`,
   },
