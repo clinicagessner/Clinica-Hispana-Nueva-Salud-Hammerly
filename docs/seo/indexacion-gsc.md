@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-08; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 93 de 108 URLs del sitemap indexadas · 15 sin indexar (8 desconocida · 4 descubierta sin indexar · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-09; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 93 de 108 URLs del sitemap indexadas · 15 sin indexar (8 desconocida · 4 descubierta sin indexar · 3 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 154 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
+## Tanda 154 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 09/12/2026
 
 - [ ] https://www.clinicahispananhammerly.com/en/services/ginecologia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/services/prueba-tuberculosis  — cambiada 2026-12-01
@@ -22,25 +22,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananhammerly.com/services/suturas-heridas  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 - [ ] https://www.clinicahispananhammerly.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
-
-## Tanda 159 — cambios del 2026-12-08 (análisis diario: exámenes de sangre (título y meta) y referencias con la fórmula única)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
-
-- [x] https://www.clinicahispananhammerly.com/services/examenes-sangre  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/en/services/examenes-sangre  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/services/tiroides  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/en/services/tiroides  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/services/ultrasonido  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/en/services/ultrasonido  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/blog/mitos-verdades-ultrasonido-seguro-duele  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/en/blog/mitos-verdades-ultrasonido-seguro-duele  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/services/examen-fisico-escolar  — cambiada 2026-12-08
-- [x] https://www.clinicahispananhammerly.com/en/services/examen-fisico-escolar  — cambiada 2026-12-08
-
-## Tanda 160 — cambios del 2026-12-08 (referencias con la fórmula única (resto))
-
 - [ ] https://www.clinicahispananhammerly.com/services/extraccion-implantes  — cambiada 2026-12-08
 - [ ] https://www.clinicahispananhammerly.com/en/services/extraccion-implantes  — cambiada 2026-12-08
 - [ ] https://www.clinicahispananhammerly.com/services/examen-heces  — cambiada 2026-12-08
+
+## Tanda 160 — cambios del 2026-12-08 (referencias con la fórmula única (resto))
+
 - [ ] https://www.clinicahispananhammerly.com/en/services/examen-heces  — cambiada 2026-12-08
 
 ## Tanda 161
@@ -308,3 +295,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananhammerly.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-01
 - [x] https://www.clinicahispananhammerly.com/en/services/anticonceptivos  — cambiada 2026-12-01
 - [x] https://www.clinicahispananhammerly.com/en/services/examen-heces  — cambiada 2026-12-01
+
+## Tanda 159 — cambios del 2026-12-08 (análisis diario: exámenes de sangre (título y meta) y referencias con la fórmula única)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
+
+- [x] https://www.clinicahispananhammerly.com/services/examenes-sangre  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/services/examenes-sangre  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/services/tiroides  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/services/tiroides  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/services/ultrasonido  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/services/ultrasonido  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/blog/mitos-verdades-ultrasonido-seguro-duele  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/blog/mitos-verdades-ultrasonido-seguro-duele  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/services/examen-fisico-escolar  — cambiada 2026-12-08
+- [x] https://www.clinicahispananhammerly.com/en/services/examen-fisico-escolar  — cambiada 2026-12-08
