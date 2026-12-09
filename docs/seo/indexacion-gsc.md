@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 154 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 09/12/2026
 
+- [ ] https://www.clinicahispananhammerly.com/blog/herida-tarda-en-sanar-cuando-revisarla  — cambiada 2026-12-09 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispananhammerly.com/en/blog/herida-tarda-en-sanar-cuando-revisarla  — cambiada 2026-12-09 (post nuevo del blog semanal)
 - [ ] https://www.clinicahispananhammerly.com/en/services/ginecologia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/services/prueba-tuberculosis  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananhammerly.com/en/services/vacunas  — cambiada 2026-12-01
@@ -23,12 +25,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananhammerly.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 - [ ] https://www.clinicahispananhammerly.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 - [ ] https://www.clinicahispananhammerly.com/services/extraccion-implantes  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/en/services/extraccion-implantes  — cambiada 2026-12-08
-- [ ] https://www.clinicahispananhammerly.com/services/examen-heces  — cambiada 2026-12-08
 
 ## Tanda 160 — cambios del 2026-12-08 (referencias con la fórmula única (resto))
 
 - [ ] https://www.clinicahispananhammerly.com/en/services/examen-heces  — cambiada 2026-12-08
+
+## Tanda 162 — cambios del 2026-12-09 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispananhammerly.com/en/services/extraccion-implantes  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananhammerly.com/services/examen-heces  — cambiada 2026-12-09
 
 ## Tanda 161
 
