@@ -26,12 +26,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananhammerly.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-02
 - [x] https://www.clinicahispananhammerly.com/services/extraccion-implantes  — cambiada 2026-12-08
 
-## Tanda 160 — cambios del 2026-12-08 (referencias con la fórmula única (resto))
+## Tanda 160 — cambios del 2026-12-08 (referencias con la fórmula única (resto))  📨 ENVIADA 10/12/2026
 
 - [ ] https://www.clinicahispananhammerly.com/en/services/examen-heces  — cambiada 2026-12-08
-
-## Tanda 162 — cambios del 2026-12-09 (devueltas de la tanda de hoy por el post del blog semanal)
-
 - [ ] https://www.clinicahispananhammerly.com/en/services/extraccion-implantes  — cambiada 2026-12-09
 - [ ] https://www.clinicahispananhammerly.com/services/examen-heces  — cambiada 2026-12-09
 
