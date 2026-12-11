@@ -13,7 +13,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 42 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 162 — cambios del 2026-12-11 (promo chequeos en familia)
+## Tanda 162 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.clinicahispananhammerly.com/  — cambiada 2026-12-11
 - [ ] https://www.clinicahispananhammerly.com/en  — cambiada 2026-12-11
