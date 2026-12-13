@@ -13,12 +13,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 17 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 167 — cambios del 2026-12-12 (devueltas por error de GSC el 11/12)  📨 ENVIADA 12/12/2026
+## Tanda 167 — cambios del 2026-12-12 (devueltas por error de GSC el 11/12)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.clinicahispananhammerly.com/  — cambiada 2026-12-12
-- [ ] https://www.clinicahispananhammerly.com/en  — cambiada 2026-12-12
-- [ ] https://www.clinicahispananhammerly.com/en/promociones  — cambiada 2026-12-12
-- [ ] https://www.clinicahispananhammerly.com/promociones  — cambiada 2026-12-12
+- [x] https://www.clinicahispananhammerly.com/  — cambiada 2026-12-12
+- [x] https://www.clinicahispananhammerly.com/en  — cambiada 2026-12-12
+- [x] https://www.clinicahispananhammerly.com/en/promociones  — cambiada 2026-12-12
+- [x] https://www.clinicahispananhammerly.com/promociones  — cambiada 2026-12-12
 
 ## Tanda 168
 
