@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 14 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
+## Tanda 169 — cambios del 2026-12-16 (post del blog semanal)  📨 ENVIADA 16/12/2026
+
+- [ ] https://www.clinicahispananhammerly.com/blog/rinones-creatinina-examen-orina-que-dicen  — cambiada 2026-12-16
+- [ ] https://www.clinicahispananhammerly.com/en/blog/rinones-creatinina-examen-orina-que-dicen  — cambiada 2026-12-16
+
 ## Tanda 168
 
 - [ ] https://www.clinicahispananhammerly.com/services/examen-alcohol-drogas  — cambiada 2026-10-07 · rastreada 2026-10-04 · indexada · 81 impr.
