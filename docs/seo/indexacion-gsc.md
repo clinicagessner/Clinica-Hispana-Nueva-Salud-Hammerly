@@ -6,11 +6,11 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 96 de 112 URLs del sitemap indexadas · 16 sin indexar (9 desconocida · 5 rastreada sin indexar · 2 descubierta sin indexar).
+**Estado (actualizado 2026-12-23; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 96 de 112 URLs del sitemap indexadas · 16 sin indexar (9 desconocida · 5 rastreada sin indexar · 2 descubierta sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-23).
+2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
 ## Tanda 170
@@ -19,17 +19,23 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananhammerly.com/en/walk-in  — cambiada 2026-10-07 · rastreada 2026-09-17 · indexada · 51 impr.
 - [ ] https://www.clinicahispananhammerly.com/en/services/cirugias-menores  — cambiada 2026-10-07 · rastreada 2026-08-19 · indexada · 6 impr.
 - [ ] https://www.clinicahispananhammerly.com/en/services/examen-alcohol-drogas  — cambiada 2026-10-07 · rastreada 2026-09-12 · indexada · 6 impr.
+- [ ] https://www.clinicahispananhammerly.com/services/extraccion-implantes  — cambiada 2026-12-08 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-12-09 · 35 impr.
 - [ ] https://www.clinicahispananhammerly.com/services/enfermedades-transmision-sexual  — cambiada 2026-10-15 · rastreada 2026-08-09 · rastreada sin indexar · pedida 2026-10-20 · 6 impr.
+- [ ] https://www.clinicahispananhammerly.com/services/prueba-embarazo  — cambiada 2026-10-07 · desconocida · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.clinicahispananhammerly.com/services/suturas-heridas  — cambiada 2026-10-07 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.clinicahispananhammerly.com/en/services/alergias  — cambiada 2026-11-05 · rastreada 2026-07-15 · rastreada sin indexar · pedida 2026-12-06 · 7 impr.
 - [ ] https://www.clinicahispananhammerly.com/en/services/tiroides  — cambiada 2026-12-08 · rastreada 2026-07-15 · rastreada sin indexar · pedida 2026-12-08 · 3 impr.
-- [ ] https://www.clinicahispananhammerly.com/en/services/condiciones-cronicas  — cambiada 2026-10-15 · rastreada 2026-07-15 · rastreada sin indexar · pedida 2026-12-06 · 1 impr.
-- [ ] https://www.clinicahispananhammerly.com/en/services/anticonceptivos  — cambiada 2026-10-15 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispananhammerly.com/en/services/examen-dot  — cambiada 2026-11-27 · desconocida · pedida 2026-12-03 · 0 impr.
 
 ## Tanda 171
 
+- [ ] https://www.clinicahispananhammerly.com/en/services/condiciones-cronicas  — cambiada 2026-10-15 · rastreada 2026-07-15 · rastreada sin indexar · pedida 2026-12-06 · 1 impr.
+- [ ] https://www.clinicahispananhammerly.com/en/services/anticonceptivos  — cambiada 2026-10-15 · desconocida · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicahispananhammerly.com/en/services/examen-dot  — cambiada 2026-11-27 · desconocida · pedida 2026-12-03 · 0 impr.
 - [ ] https://www.clinicahispananhammerly.com/en/services/examenes-sangre  — cambiada 2026-12-08 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
+- [ ] https://www.clinicahispananhammerly.com/en/services/ginecologia  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.clinicahispananhammerly.com/en/services/prueba-tuberculosis  — cambiada 2026-10-07 · desconocida · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.clinicahispananhammerly.com/en/services/salud-hombre  — cambiada 2026-11-27 · desconocida · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananhammerly.com/en/services/vacunas  — cambiada 2026-10-07 · desconocida · pedida 2026-12-09 · 0 impr.
 
 ## Historial (tandas pedidas)
 
