@@ -13,6 +13,7 @@ import { getAllServices } from "@/lib/services";
 import { getLocalizedFaq, getLocalizedService } from "@/lib/utils";
 import { absoluteUrl } from "@/lib/seo";
 import type { Locale } from "@/types";
+import { I693_PAUSADO, I693_POST_SLUGS, I693_SERVICE_SLUGS } from "@/lib/pausas";
 
 // llms.txt y llms-full.txt se generan desde los mismos datos que las páginas
 // (servicios, promociones, posts, FAQ, contacto), así no quedan desfasados.
@@ -25,6 +26,14 @@ const ADDRESS = `${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.s
 const WA = CONTACT_INFO.whatsapp.replace(/\D/g, "");
 const link = (text: string, path: string, locale: Locale) =>
   `[${text}](${absoluteUrl(path, locale)})`;
+
+// Coletilla del I-693 pausado en servicio y guías: los asistentes de IA citan llms.txt tal cual.
+const pausa = (slug: string, locale: Locale) =>
+  I693_PAUSADO && (I693_SERVICE_SLUGS.includes(slug) || I693_POST_SLUGS.includes(slug))
+    ? locale === "en"
+      ? " Notice: temporarily paused until further notice."
+      : " Aviso: temporalmente pausado hasta nuevo aviso."
+    : "";
 
 const AREAS = "Houston and the Spring Branch area";
 const AREAS_ES = "Houston y la zona de Spring Branch";
@@ -119,7 +128,7 @@ function servicesBlock(locale: Locale, full: boolean): string[] {
     if (items.length === 0) continue;
     L.push(`### ${locale === "en" ? c.labelEn : c.label}`, "");
     for (const s of items) {
-      L.push(`- ${link(s.title, `/services/${s.slug}`, locale)}: ${s.shortDescription}`);
+      L.push(`- ${link(s.title, `/services/${s.slug}`, locale)}: ${s.shortDescription}${pausa(s.slug, locale)}`);
       if (!full) continue;
       if (s.features.length) L.push(`  - ${s.features.join("; ")}`);
       for (const f of getServiceFaqs(s.slug).map((q) => getLocalizedFaq(q, locale))) {
@@ -153,7 +162,7 @@ function postsBlock(locale: Locale): string[] {
   return [
     `## ${t.posts}`,
     "",
-    ...getAllPosts(locale).map((p) => `- ${link(p.title, `/blog/${p.slug}`, locale)}: ${p.description}`),
+    ...getAllPosts(locale).map((p) => `- ${link(p.title, `/blog/${p.slug}`, locale)}: ${p.description}${pausa(p.slug, locale)}`),
     "",
   ];
 }
