@@ -12,6 +12,13 @@ Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmai
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 175 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicahispananhammerly.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananhammerly.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananhammerly.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananhammerly.com/en  — cambiada 2026-12-25
+
 ## Tanda 173
 
 - [ ] https://www.clinicahispananhammerly.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-10-07 · rastreada 2026-08-24 · indexada · 0 impr.
