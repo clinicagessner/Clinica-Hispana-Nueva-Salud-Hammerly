@@ -182,5 +182,18 @@
  },
  "en|blog|atencion-medica-sin-seguro-houston": {
   "t": "Healthcare without insurance in Houston: your options | Hammerly"
+ },
+ "en|pagina|services": {
+  "t": "Medical services at your Hispanic clinic | Nueva Salud Hammerly",
+  "d": "Professional care in Spanish, with affordable pricing and walk-ins welcome. Nueva Salud Hammerly."
+ },
+ "es|pagina|blog": {
+  "d": "Guías y consejos de salud en español del equipo de Nueva Salud Hammerly, en Hammerly Blvd, Houston."
+ },
+ "en|pagina|blog": {
+  "d": "Health guides and tips from the Nueva Salud Hammerly team, on Hammerly Blvd, Houston."
+ },
+ "es|pagina|walk-in": {
+  "t": "Clínica Hispana Sin Cita en Houston | Nueva Salud Hammerly"
  }
 }

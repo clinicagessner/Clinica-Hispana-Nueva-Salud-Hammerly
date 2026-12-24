@@ -18,6 +18,7 @@ import { ctaButton } from "@/lib/button-styles";
 import { cn } from "@/lib/utils";
 import type { Locale } from "@/types";
 
+import { metaUnica } from "@/lib/meta-unica";
 // COPY local bilingüe (sin message keys), propio de esta landing.
 const COPY = {
   es: {
@@ -108,7 +109,7 @@ const COPY = {
 
 const BENEFIT_ICONS = [DoorOpen, Wallet, HeartHandshake, Clock];
 
-export async function generateMetadata({
+async function metadataBase({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -290,4 +291,9 @@ export default async function WalkInPage({
       </section>
     </>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale } = await props.params;
+  return metaUnica(await metadataBase(props), "pagina", locale, "walk-in");
 }
