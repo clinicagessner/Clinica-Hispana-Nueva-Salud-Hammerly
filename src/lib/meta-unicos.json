@@ -1,0 +1,186 @@
+{
+ "es|services|condiciones-cronicas": {
+  "t": "Control de Diabetes, Hipertensión y Colesterol | Hammerly",
+  "d": "Control de diabetes, hipertensión y dislipidemias en Hammerly Blvd, Houston. Laboratorio y seguimiento en español, con precios accesibles."
+ },
+ "en|services|condiciones-cronicas": {
+  "t": "Diabetes, Hypertension & Cholesterol Care | Nueva Salud Hammerly",
+  "d": "Diabetes, hypertension and dyslipidemia management on Hammerly Blvd, Houston. Lab work and follow-up in Spanish, with affordable pricing."
+ },
+ "es|services|tiroides": {
+  "d": "Exámenes y tratamiento de la tiroides en Hammerly Blvd, Houston. Pruebas de laboratorio y control en español, con precios accesibles."
+ },
+ "en|services|tiroides": {
+  "d": "Thyroid testing and treatment on Hammerly Blvd, Houston. Lab tests and follow-up in Spanish, with affordable pricing."
+ },
+ "es|services|alergias": {
+  "d": "Exámenes y tratamiento de alergias en Hammerly Blvd, Houston. Diagnóstico y manejo en español, con precios accesibles."
+ },
+ "en|services|alergias": {
+  "d": "Allergy testing and treatment on Hammerly Blvd, Houston. Diagnosis and management in Spanish, with affordable pricing."
+ },
+ "es|services|enfermedades-respiratorias": {
+  "t": "Pruebas de Flu y COVID y Enfermedades Respiratorias | Hammerly",
+  "d": "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Hammerly Blvd, Houston. Sin cita previa, en español."
+ },
+ "en|services|enfermedades-respiratorias": {
+  "t": "Flu & COVID Testing and Respiratory Illness Care | Hammerly",
+  "d": "Flu and COVID testing and respiratory illness treatment on Hammerly Blvd, Houston. Walk-ins welcome, in Spanish."
+ },
+ "es|services|examen-fisico-escolar": {
+  "t": "Examen Físico Escolar y Deportivo en Houston | Hammerly"
+ },
+ "es|services|prueba-embarazo": {
+  "d": "Examen y diagnóstico de embarazo en Hammerly Blvd, Houston. Pruebas confiables y orientación en español, con precios accesibles."
+ },
+ "en|services|prueba-embarazo": {
+  "d": "Pregnancy testing and confirmation on Hammerly Blvd, Houston. Reliable tests and guidance in Spanish, with affordable pricing."
+ },
+ "es|services|anticonceptivos": {
+  "d": "Tratamientos anticonceptivos en Hammerly Blvd, Houston: orientación, pastillas e inyección. En español, con precios accesibles."
+ },
+ "en|services|anticonceptivos": {
+  "d": "Contraceptive methods on Hammerly Blvd, Houston: guidance, pills and injection. In Spanish, with affordable pricing."
+ },
+ "es|services|extraccion-implantes": {
+  "d": "Extracción de implantes subdérmicos en Hammerly Blvd, Houston, procedimiento seguro y en español. Con precios accesibles."
+ },
+ "en|services|extraccion-implantes": {
+  "d": "Subdermal implant removal on Hammerly Blvd, Houston, a safe procedure in Spanish. With affordable pricing."
+ },
+ "es|services|salud-hombre": {
+  "t": "Urología y Salud del Hombre en Houston: Próstata y PSA | Hammerly"
+ },
+ "es|services|examen-heces": {
+  "d": "Exámenes de heces fecales en Hammerly Blvd, Houston. Detección de parásitos e infecciones, en español, con precios accesibles."
+ },
+ "en|services|examen-heces": {
+  "d": "Stool tests on Hammerly Blvd, Houston. Detection of parasites and infections, in Spanish, with affordable pricing."
+ },
+ "es|services|prueba-strep": {
+  "d": "Prueba de estreptococo (strep test) en Hammerly Blvd, Houston. Resultado rápido y tratamiento en español, con precios accesibles."
+ },
+ "en|services|prueba-strep": {
+  "d": "Strep test on Hammerly Blvd, Houston. Fast result and treatment in Spanish, with affordable pricing."
+ },
+ "en|services|prueba-tuberculosis": {
+  "d": "Tuberculosis (TB/PPD) test on Hammerly Blvd, Houston. For work and school, in Spanish, with affordable pricing."
+ },
+ "es|services|enfermedades-transmision-sexual": {
+  "t": "Pruebas de Enfermedades de Transmisión Sexual (STD) | Hammerly",
+  "d": "Pruebas de ETS/STD confidenciales en Hammerly Blvd, Houston. Resultados y tratamiento en español, con precios accesibles."
+ },
+ "en|services|enfermedades-transmision-sexual": {
+  "t": "Sexually Transmitted Disease (STD) Testing | Nueva Salud Hammerly",
+  "d": "Confidential STD testing on Hammerly Blvd, Houston. Results and treatment in Spanish, with affordable pricing."
+ },
+ "es|services|examen-alcohol-drogas": {
+  "d": "Exámenes de alcohol y drogas en Hammerly Blvd, Houston. Para empleo y trámites, en español, con precios accesibles."
+ },
+ "en|services|examen-alcohol-drogas": {
+  "d": "Alcohol and drug testing on Hammerly Blvd, Houston. For employment and paperwork, in Spanish, with affordable pricing."
+ },
+ "es|services|electrocardiograma": {
+  "d": "Electrocardiograma EKG en Hammerly Blvd, Houston, rápido y sin dolor. Resultados y atención en español, con precios accesibles."
+ },
+ "en|services|electrocardiograma": {
+  "d": "Electrocardiogram EKG on Hammerly Blvd, Houston, fast and painless. Results and care in Spanish, with affordable pricing."
+ },
+ "es|services|ultrasonido": {
+  "d": "Ultrasonido y ecografía en Hammerly Blvd, Houston: abdominal, pélvico y de embarazo. En español, con precios accesibles."
+ },
+ "en|services|ultrasonido": {
+  "d": "Ultrasound and sonography on Hammerly Blvd, Houston: abdominal, pelvic and pregnancy. In Spanish, with affordable pricing."
+ },
+ "es|services|examen-dot": {
+  "d": "Examen físico DOT en Hammerly Blvd, Houston para licencia CDL, en español y sin cita. Con precios accesibles."
+ },
+ "en|services|examen-dot": {
+  "d": "DOT physical exam on Hammerly Blvd, Houston for CDL license, in Spanish and walk-in. With affordable pricing."
+ },
+ "es|services|examenes-inmigracion": {
+  "d": "Examen médico de inmigración I-693 en Hammerly Blvd, Houston con médico autorizado por USCIS. Vacunas y formulario sellado."
+ },
+ "en|services|examenes-inmigracion": {
+  "d": "I-693 immigration medical exam on Hammerly Blvd, Houston with a USCIS-authorized physician. Vaccines and sealed form."
+ },
+ "en|services|vacunas": {
+  "d": "Flu and tetanus vaccines on Hammerly Blvd, Houston. Administered by medical staff in Spanish, with affordable pricing."
+ },
+ "es|services|suturas-heridas": {
+  "d": "Suturas de heridas en Hammerly Blvd, Houston. Cierre de cortes y heridas en español, con precios accesibles."
+ },
+ "en|services|suturas-heridas": {
+  "d": "Wound suturing on Hammerly Blvd, Houston. Closing cuts and wounds in Spanish, with affordable pricing."
+ },
+ "es|services|curacion-heridas": {
+  "d": "Cura y curación de heridas en Hammerly Blvd, Houston. Limpieza y vendajes en español, con precios accesibles."
+ },
+ "en|services|curacion-heridas": {
+  "d": "Wound care on Hammerly Blvd, Houston. Cleaning and dressings in Spanish, with affordable pricing."
+ },
+ "en|services|cirugias-menores": {
+  "d": "Minor surgery on Hammerly Blvd, Houston: moles, cysts and lipomas. Outpatient procedure in Spanish, with affordable pricing."
+ },
+ "es|services|drenaje-abscesos": {
+  "d": "Drenaje de abscesos en Hammerly Blvd, Houston. Tratamiento de infecciones de piel en español, con precios accesibles."
+ },
+ "en|services|drenaje-abscesos": {
+  "d": "Abscess drainage on Hammerly Blvd, Houston. Treatment of skin infections in Spanish, with affordable pricing."
+ },
+ "es|services|unas-encarnadas": {
+  "d": "Extracción de uñas encarnadas en Hammerly Blvd, Houston. Procedimiento con anestesia local en español, con precios accesibles."
+ },
+ "en|services|unas-encarnadas": {
+  "d": "Ingrown toenail removal on Hammerly Blvd, Houston. Procedure with local anesthesia in Spanish, with affordable pricing."
+ },
+ "es|blog|salud-hombre-houston-chequeos-preventivos": {
+  "t": "Salud del hombre en Houston: chequeos preventivos | Hammerly"
+ },
+ "en|blog|salud-hombre-houston-chequeos-preventivos": {
+  "t": "Men's health in Houston: preventive checkups that save lives | Hammerly"
+ },
+ "es|blog|salud-mujer-houston-servicios-ginecologia": {
+  "t": "Salud de la mujer en Houston: servicios de ginecología | Hammerly"
+ },
+ "en|blog|salud-mujer-houston-servicios-ginecologia": {
+  "t": "Women's health in Houston: gynecology services | Hammerly"
+ },
+ "es|blog|medicos-autorizados-uscis-houston-civil-surgeon": {
+  "t": "Médicos autorizados por USCIS en Houston (Civil Surgeon) | Hammerly",
+  "d": "Qué es un civil surgeon, por qué lo necesitas para tu examen de inmigración y cómo encontrar uno en Hammerly Blvd, Houston que hable español."
+ },
+ "en|blog|medicos-autorizados-uscis-houston-civil-surgeon": {
+  "t": "USCIS-authorized physicians in Houston (Civil Surgeon) | Hammerly",
+  "d": "What a civil surgeon is, why you need one for your immigration exam, and how to find one on Hammerly Blvd, Houston who speaks Spanish."
+ },
+ "es|blog|laboratorio-clinico-houston-analisis-sangre": {
+  "t": "Laboratorio clínico en Houston: análisis de sangre | Hammerly"
+ },
+ "en|blog|laboratorio-clinico-houston-analisis-sangre": {
+  "t": "Clinical lab in Houston: blood tests explained | Hammerly"
+ },
+ "es|blog|guia-examen-medico-inmigracion-i693-houston": {
+  "t": "Guía del examen médico de inmigración I-693 en Houston | Hammerly"
+ },
+ "en|blog|guia-examen-medico-inmigracion-i693-houston": {
+  "t": "Guide to the I-693 immigration medical exam in Houston | Hammerly"
+ },
+ "es|blog|examen-dot-cdl-camioneros-houston": {
+  "t": "Examen DOT para camioneros CDL en Houston | Nueva Salud Hammerly"
+ },
+ "es|blog|control-diabetes-houston-guia-pacientes": {
+  "t": "Control de diabetes en Houston: guía para pacientes | Hammerly",
+  "d": "Aprende a controlar tu diabetes con una guía práctica en español: alimentación, monitoreo y seguimiento médico en Hammerly Blvd, Houston."
+ },
+ "en|blog|control-diabetes-houston-guia-pacientes": {
+  "t": "Diabetes management in Houston: a patient guide | Hammerly",
+  "d": "Learn to manage your diabetes with a practical guide: nutrition, monitoring and medical follow-up on Hammerly Blvd, Houston."
+ },
+ "es|blog|atencion-medica-sin-seguro-houston": {
+  "t": "Atención médica sin seguro en Houston: tus opciones | Hammerly"
+ },
+ "en|blog|atencion-medica-sin-seguro-houston": {
+  "t": "Healthcare without insurance in Houston: your options | Hammerly"
+ }
+}
