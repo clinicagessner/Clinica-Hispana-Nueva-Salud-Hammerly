@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmai
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 175 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
+## Tanda 175 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.clinicahispananhammerly.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananhammerly.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananhammerly.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananhammerly.com/en  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananhammerly.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/services/electrocardiograma  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/services/examenes-inmigracion  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/services/examen-dot  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispananhammerly.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispananhammerly.com/  — cambiada 2026-12-25
+- [x] https://www.clinicahispananhammerly.com/en  — cambiada 2026-12-25
+- [x] https://www.clinicahispananhammerly.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/services/electrocardiograma  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/services/examenes-inmigracion  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/services/examen-dot  — cambiada 2026-12-24
 
 ## Tanda 176 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
