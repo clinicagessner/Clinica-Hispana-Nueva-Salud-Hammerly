@@ -50,7 +50,7 @@
   "Services": {
     "eyebrow": "Our services",
     "title": "A medical center with everything your family needs",
-    "subtitle": "A wide range of medical services with professional care in your language.",
+    "subtitle": "Medical services at Nueva Salud Hammerly, with professional care in your language.",
     "cta": "View all services",
     "featured": "Featured"
   },
@@ -91,7 +91,7 @@
   "Gynecology": {
     "eyebrow": "Women's health",
     "title": "Gynecology Consultation in Spanish",
-    "body": "We care for your health at every stage with comprehensive gynecological care, with the privacy and respect you deserve. Pap smears, checkups and guidance, all in your language.",
+    "body": "Pap smears, checkups and guidance at Nueva Salud Hammerly. Privacy and respect at every stage, on Hammerly Blvd, Houston and in your language.",
     "point1": "Pap smear and annual checkup",
     "point2": "Family planning and guidance",
     "point3": "Care for infections and discomfort",
@@ -113,7 +113,7 @@
   "Faq": {
     "eyebrow": "Frequently asked questions",
     "title": "We answer your questions",
-    "subtitle": "The things patients ask us most before their first visit."
+    "subtitle": "What people ask Nueva Salud Hammerly before a first visit."
   },
   "Location": {
     "eyebrow": "Visit us",
@@ -130,7 +130,7 @@
   "Contact": {
     "eyebrow": "Contact us",
     "title": "Book your visit or request information",
-    "subtitle": "Leave us your details and we'll get back to you as soon as possible. You can also call us directly.",
+    "subtitle": "Write to Nueva Salud Hammerly and we reply soon, or just call.",
     "nameLabel": "Full name",
     "namePlaceholder": "Your name",
     "phoneLabel": "Phone",
@@ -159,7 +159,7 @@
   "BlogPreview": {
     "eyebrow": "From the blog",
     "title": "Health guides for the Hispanic community",
-    "subtitle": "Clear information about your health and the clinic's services.",
+    "subtitle": "Health explained plainly by Nueva Salud Hammerly.",
     "cta": "View the full blog"
   },
   "Footer": {
@@ -173,7 +173,7 @@
     "privacy": "Privacy policy",
     "rights": "All rights reserved.",
     "developedBy": "Developed by",
-    "disclaimer": "The information on this site is educational and does not replace a medical consultation."
+    "disclaimer": "Educational content from Nueva Salud Hammerly; not a substitute for seeing a clinician."
   },
   "Floating": {
     "call": "Call",
@@ -183,7 +183,7 @@
   },
   "ServicesPage": {
     "title": "Medical services at your Hispanic clinic in Houston, TX",
-    "subtitle": "Professional care in Spanish, with affordable pricing and walk-ins welcome.",
+    "subtitle": "Services at Nueva Salud Hammerly on Hammerly Blvd, Houston: in Spanish, walk-ins welcome, fair prices.",
     "filterAll": "All",
     "filtersLabel": "Filter by category",
     "resultsEmpty": "There are no services in this category."
@@ -191,7 +191,7 @@
   "ServiceDetail": {
     "backToServices": "Back to services",
     "ctaTitle": "Ready for your visit?",
-    "ctaBody": "Call or message us. We care for you in Spanish, with affordable pricing.",
+    "ctaBody": "Call or message Nueva Salud Hammerly: Spanish and fair prices on Hammerly Blvd, Houston.",
     "ctaCall": "Call now",
     "ctaContact": "Request information",
     "faqTitle": "Frequently asked questions",
@@ -201,7 +201,7 @@
   },
   "BlogPage": {
     "title": "Health blog",
-    "subtitle": "Health guides and tips for the Hispanic community of Houston.",
+    "subtitle": "Health guides and tips from Nueva Salud Hammerly for the Hispanic community.",
     "empty": "We'll publish new guides soon."
   },
   "BlogPost": {
@@ -229,7 +229,7 @@
   "MensHealth": {
     "eyebrow": "Men's health",
     "title": "Men's Health Exams in Spanish",
-    "body": "We care for your health with key men's exams: prostate antigen (PSA), testosterone and a general checkup, with results explained in your language.",
+    "body": "PSA, testosterone and a general checkup at Nueva Salud Hammerly. Results explained in your language, on Hammerly Blvd, Houston.",
     "cta": "See the service",
     "cond1": "Prostate antigen (PSA)",
     "cond2": "Testosterone level",
