@@ -2269,11 +2269,11 @@ To start your immigration medical exam, stop by Hammerly Blvd any day of the wee
     title: "Vacunas contra la Influenza y Toxoide Tetánico",
     titleEn: "Flu and Tetanus (Tdap) Vaccines",
     shortDescription:
-      "Vacunas de flu y toxoide tetánico en Houston, TX. Aplicación por personal médico en español, con precios accesibles.",
+      "Vacunas de flu y toxoide tetánico en Hammerly Blvd, Houston. Aplicación por personal médico en español, con precios accesibles.",
     shortDescriptionEn:
       "Flu and tetanus vaccines on Hammerly Blvd, Houston. Administered by medical staff.",
     description:
-      "Vacunas de flu y toxoide tetánico en Houston, TX. Aplicación por personal médico en español, con precios accesibles.",
+      "Vacunas de flu y toxoide tetánico en Hammerly Blvd, Houston. Aplicación por personal médico en español, con precios accesibles.",
     descriptionEn:
       "Flu and tetanus vaccines on Hammerly Blvd, Houston. Administered by medical staff.",
     keywords: [
