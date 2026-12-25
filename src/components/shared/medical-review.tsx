@@ -41,8 +41,8 @@ export function MedicalReview({
             : "Contenido revisado por el equipo médico de "}
           <strong className="font-semibold text-slate-dark">{SITE_CONFIG.name}</strong>.{" "}
           {en
-            ? "This page is general information and does not replace a medical visit."
-            : "Esta página es información general y no sustituye una consulta médica."}
+            ? "General information from Nueva Salud Hammerly; it does not replace a medical visit."
+            : "Información general de Nueva Salud Hammerly; no sustituye una consulta médica."}
         </p>
         <p className="mt-2 text-xs text-slate-primary">
           {published ? (
