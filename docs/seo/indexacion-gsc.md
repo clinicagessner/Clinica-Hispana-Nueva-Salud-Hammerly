@@ -6,27 +6,27 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-24; URL Inspection API, datos de hoy 2026-12-24):** 98 de 114 URLs del sitemap indexadas · 16 sin indexar (7 descubierta sin indexar · 5 rastreada sin indexar · 4 desconocida).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-24: antiguos (2026-12-24): --sin-fetch):** 98 de 114 URLs del sitemap indexadas · 16 sin indexar (7 descubierta sin indexar · 5 rastreada sin indexar · 4 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 16 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 175 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+## Tanda 175 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.clinicahispananhammerly.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispananhammerly.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispananhammerly.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispananhammerly.com/en  — cambiada 2026-12-25
-
-## Tanda 176 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
-
 - [ ] https://www.clinicahispananhammerly.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananhammerly.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananhammerly.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananhammerly.com/services/electrocardiograma  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananhammerly.com/services/examenes-inmigracion  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananhammerly.com/services/examen-dot  — cambiada 2026-12-24
+
+## Tanda 176 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
+
 - [ ] https://www.clinicahispananhammerly.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananhammerly.com/walk-in  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananhammerly.com/services/drenaje-abscesos  — cambiada 2026-12-24
