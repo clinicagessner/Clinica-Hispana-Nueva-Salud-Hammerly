@@ -313,9 +313,9 @@ export const SERVICES: Service[] = [
     title: "Control de Diabetes, Hipertensión y Colesterol",
     titleEn: "Diabetes, Hypertension & Cholesterol Care",
     shortDescription:
-      "Exámenes y control de diabetes, presión alta y dislipidemias (colesterol y triglicéridos), con seguimiento cercano.",
+      "Control de diabetes, hipertensión y dislipidemias en Hammerly Blvd, Houston. Laboratorio y seguimiento. No necesitas cita ni seguro.",
     shortDescriptionEn:
-      "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
+      "Diabetes, hypertension and dyslipidemia management on Hammerly Blvd, Houston. Lab work and follow-up. No appointment or insurance required.",
     description:
       "Control de diabetes, hipertensión y dislipidemias en Hammerly Blvd, Houston. Laboratorio y seguimiento. No necesitas cita ni seguro.",
     descriptionEn:
@@ -405,9 +405,9 @@ Due for a diabetes, blood pressure or cholesterol check? Stop by our Hammerly Bl
     title: "Exámenes y Tratamiento de la Tiroides",
     titleEn: "Thyroid Testing & Treatment",
     shortDescription:
-      "Diagnóstico y tratamiento de enfermedades de la tiroides (hipotiroidismo e hipertiroidismo) con seguimiento en español.",
+      "Exámenes y tratamiento de la tiroides en Hammerly Blvd, Houston. Pruebas de laboratorio y control. Consulta en español, sin gastar de más.",
     shortDescriptionEn:
-      "Diagnosis and treatment of thyroid conditions (hypothyroidism and hyperthyroidism) with follow-up in Spanish.",
+      "Thyroid testing and treatment on Hammerly Blvd, Houston. Lab tests and follow-up. Visits in Spanish without overspending.",
     description:
       "Exámenes y tratamiento de la tiroides en Hammerly Blvd, Houston. Pruebas de laboratorio y control. Consulta en español, sin gastar de más.",
     descriptionEn:
@@ -485,9 +485,9 @@ Our Hammerly Blvd office sees thyroid patients seven days a week, evenings inclu
     title: "Exámenes y Tratamiento de Alergias",
     titleEn: "Allergy Testing & Treatment",
     shortDescription:
-      "Evaluación y tratamiento de alergias estacionales, respiratorias y de la piel, con atención en español.",
+      "Exámenes y tratamiento de alergias en Hammerly Blvd, Houston. Diagnóstico y manejo.",
     shortDescriptionEn:
-      "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
+      "Allergy testing and treatment on Hammerly Blvd, Houston. Diagnosis and management.",
     description:
       "Exámenes y tratamiento de alergias en Hammerly Blvd, Houston. Diagnóstico y manejo.",
     descriptionEn:
@@ -579,9 +579,9 @@ For everything else, bring your current allergy medicine to Hammerly Blvd; we ta
     title: "Pruebas de Flu y COVID y Enfermedades Respiratorias",
     titleEn: "Flu & COVID Testing and Respiratory Illness Care",
     shortDescription:
-      "Pruebas de detección de influenza (flu) y COVID, y tratamiento de gripe, tos y enfermedades respiratorias.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Hammerly Blvd, Houston. Sin cita previa. Consulta en español, sin gastar de más.",
     shortDescriptionEn:
-      "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
+      "Flu and COVID testing and respiratory illness treatment on Hammerly Blvd, Houston. Walk-ins welcome. Visits in Spanish without overspending.",
     description:
       "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Hammerly Blvd, Houston. Sin cita previa. Consulta en español, sin gastar de más.",
     descriptionEn:
@@ -677,9 +677,9 @@ For everything else, don't let the cough drag on. Come see us at Hammerly Blvd t
     metaTitle: "Examen Físico Escolar y Deportivo en Houston",
     metaTitleEn: "School & Sports Physicals in Houston",
     shortDescription:
-      "Exámenes físicos para la escuela y los deportes, rápidos y con los formularios completados.",
+      "Examen físico escolar y deportivo en Spring Branch, Houston: llenamos el formulario que pide la escuela o el equipo. Sin cita y en español.",
     shortDescriptionEn:
-      "Physical exams for school and sports, fast and with the forms completed.",
+      "School and sports physicals in Spring Branch, Houston: we fill out the form your school or team requires. Walk-in, in Spanish or English.",
     description:
       "Examen físico escolar y deportivo en Spring Branch, Houston: llenamos el formulario que pide la escuela o el equipo. Sin cita y en español.",
     descriptionEn:
@@ -770,9 +770,9 @@ Weekday evenings and Saturdays at our Hammerly Blvd clinic are a good time to br
     metaTitle: "Clínica para la Mujer y Ginecología en Houston",
     metaTitleEn: "Women's Clinic & Gynecology in Houston",
     shortDescription:
-      "Papanicolaou, cultivos vaginales y tratamiento de infecciones vaginales, con privacidad y en español.",
+      "Clínica para la mujer en Houston, TX: papanicolaou, ultrasonido, inyección anticonceptiva y cultivos. Consulta inicial gratis y en español.",
     shortDescriptionEn:
-      "Pap smear, vaginal cultures and treatment of vaginal infections, with privacy and in Spanish.",
+      "Women's clinic in Houston, TX: Pap smear, ultrasound, birth control shot and cultures. Free initial consultation, in Spanish.",
     description:
       "Clínica para la mujer en Houston, TX: papanicolaou, ultrasonido, inyección anticonceptiva y cultivos. Consulta inicial gratis y en español.",
     descriptionEn:
@@ -870,9 +870,9 @@ Ready for your gynecology visit? Call us or stop by Hammerly Blvd. We see patien
     title: "Examen y Diagnóstico de Embarazo",
     titleEn: "Pregnancy Testing & Confirmation",
     shortDescription:
-      "Pruebas de embarazo confiables y orientación sobre tus siguientes pasos, en español.",
+      "Examen y diagnóstico de embarazo en Hammerly Blvd, Houston. Pruebas confiables y orientación. Consulta en español, sin gastar de más.",
     shortDescriptionEn:
-      "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
+      "Pregnancy testing and confirmation on Hammerly Blvd, Houston. Reliable tests and guidance. Visits in Spanish without overspending.",
     description:
       "Examen y diagnóstico de embarazo en Hammerly Blvd, Houston. Pruebas confiables y orientación. Consulta en español, sin gastar de más.",
     descriptionEn:
@@ -954,9 +954,9 @@ Stop by Hammerly Blvd whenever you need to, weekday evenings included. There's n
     title: "Tratamientos Anticonceptivos",
     titleEn: "Contraceptive Methods",
     shortDescription:
-      "Orientación y métodos anticonceptivos (pastillas, inyección y más) para decidir con información, en español.",
+      "Tratamientos anticonceptivos en Hammerly Blvd, Houston: orientación, pastillas e inyección. Consulta en español, sin gastar de más.",
     shortDescriptionEn:
-      "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
+      "Contraceptive methods on Hammerly Blvd, Houston: guidance, pills and injection. Visits in Spanish without overspending.",
     description:
       "Tratamientos anticonceptivos en Hammerly Blvd, Houston: orientación, pastillas e inyección. Consulta en español, sin gastar de más.",
     descriptionEn:
@@ -1054,9 +1054,9 @@ At Hammerly Blvd we see you in Spanish or English, Sundays included.`,
     title: "Extracción de Implantes Subdérmicos",
     titleEn: "Subdermal Implant Removal",
     shortDescription:
-      "Retiro seguro de implantes anticonceptivos subdérmicos del brazo, por personal capacitado.",
+      "Extracción de implantes subdérmicos en Hammerly Blvd, Houston, procedimiento seguro. Consulta en español, sin gastar de más.",
     shortDescriptionEn:
-      "Safe removal of subdermal arm contraceptive implants by trained staff.",
+      "Subdermal implant removal on Hammerly Blvd, Houston, a safe procedure. Visits in Spanish without overspending.",
     description:
       "Extracción de implantes subdérmicos en Hammerly Blvd, Houston, procedimiento seguro. Consulta en español, sin gastar de más.",
     descriptionEn:
@@ -1254,9 +1254,9 @@ Men who work daytime hours can find evening appointments at our Hammerly Blvd of
     metaTitle: "Exámenes de Sangre Cerca de Mí, sin Cita en Houston",
     metaTitleEn: "Blood Tests Near Me, Walk-In Lab in Houston",
     shortDescription:
-      "Análisis de sangre completos con resultados rápidos e interpretación en español, sin cita previa.",
+      "Análisis y exámenes de sangre cerca de ti en Spring Branch, Houston: biometría, química, glucosa, colesterol y tiroides. Sin cita y en español.",
     shortDescriptionEn:
-      "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
+      "Blood work near you in Spring Branch, Houston: CBC, chemistry, glucose, cholesterol and thyroid tests. Walk-in, in Spanish or English.",
     description:
       "Análisis y exámenes de sangre cerca de ti en Spring Branch, Houston: biometría, química, glucosa, colesterol y tiroides. Sin cita y en español.",
     descriptionEn:
@@ -1350,7 +1350,7 @@ If you're fasting, stop by 8538 Hammerly Blvd Suite B early so you're not stuck 
     shortDescription:
       "Examen de orina y tratamiento de infecciones urinarias, rápido y en español.",
     shortDescriptionEn:
-      "Urinalysis and fast urinary infection treatment, in Spanish.",
+      "Urology visits in Spanish in Houston: urinalysis, urinary infections and overactive bladder. E-prescription sent to your pharmacy.",
     description:
       "Consulta de urología en español en Houston: examen de orina, infecciones urinarias y vejiga hiperactiva. Receta electrónica a tu farmacia.",
     descriptionEn:
@@ -1446,9 +1446,9 @@ Don't put up with another night of burning: call us or walk in at 8538 Hammerly 
     title: "Exámenes de Heces Fecales",
     titleEn: "Stool Tests",
     shortDescription:
-      "Análisis de heces fecales para detectar infecciones y problemas digestivos, en español.",
+      "Exámenes de heces fecales en Hammerly Blvd, Houston. Detección de parásitos e infecciones.",
     shortDescriptionEn:
-      "Stool analysis to detect infections and digestive problems, in Spanish.",
+      "Stool tests on Hammerly Blvd, Houston. Detection of parasites and infections.",
     description:
       "Exámenes de heces fecales en Hammerly Blvd, Houston. Detección de parásitos e infecciones.",
     descriptionEn:
@@ -1538,7 +1538,7 @@ You can drop off the container on Hammerly Blvd any day of the week, Sunday afte
     title: "Prueba de Estreptococo (Strep Test)",
     titleEn: "Strep Test",
     shortDescription:
-      "Prueba rápida de estreptococo (strep) para el dolor de garganta, con resultado rápido.",
+      "Prueba de estreptococo (strep test) en Hammerly Blvd, Houston. Resultado rápido y tratamiento. No necesitas cita ni seguro.",
     shortDescriptionEn:
       "Rapid strep test for sore throat, with a fast result.",
     description:
@@ -1626,9 +1626,9 @@ Did your child wake up with a swollen throat? Bring them to Hammerly Blvd and we
     title: "Examen de Tuberculosis (TB)",
     titleEn: "Tuberculosis (TB) Test",
     shortDescription:
-      "Prueba de tuberculosis (PPD) para trabajo, escuela o trámites, con lectura en español.",
+      "Examen de tuberculosis (TB/PPD) en Houston, TX. Para trabajo y escuela, en español, con precios accesibles.",
     shortDescriptionEn:
-      "Tuberculosis (PPD) test for work, school or paperwork, with reading in Spanish.",
+      "Tuberculosis (TB/PPD) test on Hammerly Blvd, Houston. For work and school.",
     description:
       "Examen de tuberculosis (TB/PPD) en Houston, TX. Para trabajo y escuela, en español, con precios accesibles.",
     descriptionEn:
@@ -1718,9 +1718,9 @@ You don't need to come back at the same hour for the reading: we're open until 9
     title: "Pruebas de Enfermedades de Transmisión Sexual (STD)",
     titleEn: "Sexually Transmitted Disease (STD) Testing",
     shortDescription:
-      "Pruebas de enfermedades de transmisión sexual confidenciales y sin juicios, con tratamiento.",
+      "Pruebas de ETS/STD confidenciales en Hammerly Blvd, Houston. Resultados y tratamiento. Consulta en español, sin gastar de más.",
     shortDescriptionEn:
-      "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
+      "Confidential STD testing on Hammerly Blvd, Houston. Results and treatment. Visits in Spanish without overspending.",
     description:
       "Pruebas de ETS/STD confidenciales en Hammerly Blvd, Houston. Resultados y tratamiento. Consulta en español, sin gastar de más.",
     descriptionEn:
@@ -1810,9 +1810,9 @@ Come at whatever time gives you the most privacy: we're also open on Sundays fro
     title: "Exámenes de Alcohol y Drogas",
     titleEn: "Alcohol & Drug Testing",
     shortDescription:
-      "Pruebas de alcohol y drogas para trabajo y trámites, rápidas y con documentación.",
+      "Exámenes de alcohol y drogas en Hammerly Blvd, Houston. Para empleo y trámites. No necesitas cita ni seguro.",
     shortDescriptionEn:
-      "Alcohol and drug testing for work and paperwork, fast and with documentation.",
+      "Alcohol and drug testing on Hammerly Blvd, Houston. For employment and paperwork. No appointment or insurance required.",
     description:
       "Exámenes de alcohol y drogas en Hammerly Blvd, Houston. Para empleo y trámites. No necesitas cita ni seguro.",
     descriptionEn:
@@ -1900,9 +1900,9 @@ It's best not to arrive with an empty bladder for this test: drink your usual wa
     title: "Electrocardiograma (EKG)",
     titleEn: "Electrocardiogram (EKG)",
     shortDescription:
-      "Electrocardiograma (EKG) rápido y sin dolor para evaluar la salud de tu corazón, en español.",
+      "Electrocardiograma EKG en Hammerly Blvd, Houston, rápido y sin dolor. Resultados y atención. Consulta en español, sin gastar de más.",
     shortDescriptionEn:
-      "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
+      "Electrocardiogram EKG on Hammerly Blvd, Houston, fast and painless. Results and care. Visits in Spanish without overspending.",
     description:
       "Electrocardiograma EKG en Hammerly Blvd, Houston, rápido y sin dolor. Resultados y atención. Consulta en español, sin gastar de más.",
     descriptionEn:
@@ -1986,9 +1986,9 @@ If you have severe chest pain, shortness of breath or fainting right now, don't 
     title: "Ultrasonido y Ecografía",
     titleEn: "Ultrasound & Sonography",
     shortDescription:
-      "Ultrasonidos diagnósticos y de embarazo con equipo moderno y atención en español.",
+      "Ultrasonido y ecografía en Hammerly Blvd, Houston: abdominal, pélvico y de embarazo. No necesitas cita ni seguro.",
     shortDescriptionEn:
-      "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
+      "Ultrasound and sonography on Hammerly Blvd, Houston: abdominal, pelvic and pregnancy. No appointment or insurance required.",
     description:
       "Ultrasonido y ecografía en Hammerly Blvd, Houston: abdominal, pélvico y de embarazo. No necesitas cita ni seguro.",
     descriptionEn:
@@ -2073,9 +2073,9 @@ Told to fast? Get to Hammerly Blvd early: our doors open at 9 AM every day.`,
     metaTitle: "Examen Físico DOT para CDL en Houston",
     metaTitleEn: "DOT Physical Exam for CDL in Houston",
     shortDescription:
-      "Examen físico DOT para conductores comerciales (CDL), en español y sin cita.",
+      "Examen físico DOT en Hammerly Blvd, Houston para licencia CDL, en español y sin cita.",
     shortDescriptionEn:
-      "DOT physical exam for commercial drivers (CDL), in Spanish and walk-in.",
+      "DOT physical exam on Hammerly Blvd, Houston for CDL license, in Spanish and walk-in.",
     description:
       "Examen físico DOT en Hammerly Blvd, Houston para licencia CDL, en español y sin cita.",
     descriptionEn:
@@ -2173,9 +2173,9 @@ We're open until 9 PM Monday through Saturday, so you can come by after your rou
     metaTitle: "Examen Médico de Inmigración I-693 en Houston",
     metaTitleEn: "Immigration Medical Exam I-693 in Houston",
     shortDescription:
-      "Examen médico de inmigración con médico autorizado por USCIS y el Formulario I-693 sellado.",
+      "Examen médico de inmigración I-693 en Hammerly Blvd, Houston con médico autorizado por USCIS. Vacunas y formulario sellado.",
     shortDescriptionEn:
-      "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
+      "I-693 immigration medical exam on Hammerly Blvd, Houston with a USCIS-authorized physician. Vaccines and sealed form.",
     description:
       "Examen médico de inmigración I-693 en Hammerly Blvd, Houston con médico autorizado por USCIS. Vacunas y formulario sellado.",
     descriptionEn:
@@ -2269,9 +2269,9 @@ To start your immigration medical exam, stop by Hammerly Blvd any day of the wee
     title: "Vacunas contra la Influenza y Toxoide Tetánico",
     titleEn: "Flu and Tetanus (Tdap) Vaccines",
     shortDescription:
-      "Vacuna contra la influenza (flu) y toxoide tetánico, aplicadas por personal médico, en español.",
+      "Vacunas de flu y toxoide tetánico en Houston, TX. Aplicación por personal médico en español, con precios accesibles.",
     shortDescriptionEn:
-      "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
+      "Flu and tetanus vaccines on Hammerly Blvd, Houston. Administered by medical staff.",
     description:
       "Vacunas de flu y toxoide tetánico en Houston, TX. Aplicación por personal médico en español, con precios accesibles.",
     descriptionEn:
@@ -2363,9 +2363,9 @@ Drop in for your shot Monday through Saturday until 9 PM, or Sunday until 5 PM, 
     metaTitle: "Sueros Vitaminados (Terapia IV) en Houston",
     metaTitleEn: "Vitamin IV Therapy in Houston",
     shortDescription:
-      "Suero de vitamina B12 por vía intravenosa, aplicado por personal médico.",
+      "Sueros vitaminados (terapia IV) en Spring Branch, Houston: el equipo médico revisa tu salud antes de aplicarlo. En español y sin cita.",
     shortDescriptionEn:
-      "Intravenous vitamin B12 drip, administered by medical staff.",
+      "Vitamin IV therapy in Spring Branch, Houston: the medical team checks your health before the drip. In Spanish, walk-in.",
     description:
       "Sueros vitaminados (terapia IV) en Spring Branch, Houston: el equipo médico revisa tu salud antes de aplicarlo. En español y sin cita.",
     descriptionEn:
@@ -2461,9 +2461,9 @@ If you'd like to try a vitamin IV drip, walk in to 8538 Hammerly Blvd Suite B, o
     title: "Suturas de Heridas",
     titleEn: "Wound Suturing",
     shortDescription:
-      "Suturas (puntos) para cerrar heridas de forma segura, sin cita previa y en español.",
+      "Suturas de heridas en Hammerly Blvd, Houston. Cierre de cortes y heridas. No necesitas cita ni seguro.",
     shortDescriptionEn:
-      "Sutures (stitches) to close wounds safely, walk-ins welcome and in Spanish.",
+      "Wound suturing on Hammerly Blvd, Houston. Closing cuts and wounds. No appointment or insurance required.",
     description:
       "Suturas de heridas en Hammerly Blvd, Houston. Cierre de cortes y heridas. No necesitas cita ni seguro.",
     descriptionEn:
@@ -2563,9 +2563,9 @@ For a cut that won't close, head straight to 8538 Hammerly Blvd Suite B; we're o
     title: "Cura y Curación de Heridas",
     titleEn: "Wound Care",
     shortDescription:
-      "Limpieza, curación y cambio de vendajes de heridas para una buena cicatrización, en español.",
+      "Cura y curación de heridas en Hammerly Blvd, Houston. Limpieza y vendajes. No necesitas cita ni seguro.",
     shortDescriptionEn:
-      "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
+      "Wound care on Hammerly Blvd, Houston. Cleaning and dressings. No appointment or insurance required.",
     description:
       "Cura y curación de heridas en Hammerly Blvd, Houston. Limpieza y vendajes. No necesitas cita ni seguro.",
     descriptionEn:
@@ -2669,9 +2669,9 @@ For your next dressing change, come to 8538 Hammerly Blvd Suite B; on Sundays we
     title: "Cirugías Menores",
     titleEn: "Minor Surgery",
     shortDescription:
-      "Procedimientos de cirugía menor ambulatoria (lunares, quistes, lipomas) con anestesia local.",
+      "Cirugías menores en Houston, TX: lunares, quistes y lipomas. Procedimiento ambulatorio en español, con precios accesibles.",
     shortDescriptionEn:
-      "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
+      "Minor surgery on Hammerly Blvd, Houston: moles, cysts and lipomas. Outpatient procedure.",
     description:
       "Cirugías menores en Houston, TX: lunares, quistes y lipomas. Procedimiento ambulatorio en español, con precios accesibles.",
     descriptionEn:
@@ -2761,9 +2761,9 @@ If a lump is bothering you, stop by 8538 Hammerly Blvd Suite B so we can take a 
     title: "Drenaje de Abscesos",
     titleEn: "Abscess Drainage",
     shortDescription:
-      "Drenaje de abscesos e infecciones de piel para aliviar el dolor y favorecer la curación.",
+      "Drenaje de abscesos en Hammerly Blvd, Houston. Tratamiento de infecciones de piel. No necesitas cita ni seguro.",
     shortDescriptionEn:
-      "Drainage of abscesses and skin infections to relieve pain and promote healing.",
+      "Abscess drainage on Hammerly Blvd, Houston. Treatment of skin infections. No appointment or insurance required.",
     description:
       "Drenaje de abscesos en Hammerly Blvd, Houston. Tratamiento de infecciones de piel. No necesitas cita ni seguro.",
     descriptionEn:
@@ -2865,9 +2865,9 @@ If a painful lump keeps you from sitting or moving your arm, come to 8538 Hammer
     title: "Extracción de Uñas Encarnadas",
     titleEn: "Ingrown Toenail Removal",
     shortDescription:
-      "Tratamiento de uñas encarnadas para aliviar el dolor y prevenir infecciones, en español.",
+      "Extracción de uñas encarnadas en Hammerly Blvd, Houston. Procedimiento con anestesia local. Consulta en español, sin gastar de más.",
     shortDescriptionEn:
-      "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
+      "Ingrown toenail removal on Hammerly Blvd, Houston. Procedure with local anesthesia. Visits in Spanish without overspending.",
     description:
       "Extracción de uñas encarnadas en Hammerly Blvd, Houston. Procedimiento con anestesia local. Consulta en español, sin gastar de más.",
     descriptionEn:
