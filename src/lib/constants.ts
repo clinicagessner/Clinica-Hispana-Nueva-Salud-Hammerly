@@ -239,7 +239,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     order: 4,
     title: "Examen de Testosterona",
     blurb:
-      "¿Cansado, con menos energía o menos deseo sexual? Revisa tu testosterona: examen de testosterona más examen de orina, con consulta médica gratis, por solo $79 (precio regular $220).",
+      "En Spring Branch puede salir de dudas sobre su testosterona si nota cansancio, poca energía o menos deseo: el examen, con examen de orina y consulta médica gratis, cuesta $79 (precio regular $220).",
     includes: [
       "Examen de testosterona",
       "Examen de orina",
@@ -248,7 +248,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     alt: "Flyer de la promoción Examen de Testosterona por $79 en Clínica Hispana Nueva Salud Hammerly: examen de testosterona, examen de orina y consulta médica gratis.",
     titleEn: "Testosterone Test",
     blurbEn:
-      "Tired, low on energy or with less sexual desire? Check your testosterone: testosterone test plus a urine test, with a free medical consultation, for only $79 (regular price $220).",
+      "In Spring Branch you can settle doubts about your testosterone if you notice tiredness, low energy or less desire: the test, with a urine test and a free medical consultation, costs $79 (regular price $220).",
     includesEn: [
       "Testosterone test",
       "Urine test",
@@ -264,7 +264,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     order: 5,
     title: "Chequeo de la Mujer con Ultrasonido",
     blurb:
-      "¿Hace cuánto no revisas tu salud femenina? Chequeo completo con ultrasonido pélvico, papanicolaou y examen de orina, más consulta médica gratis, por solo $179 (precio regular $300).",
+      "Revisión femenina en Hammerly Blvd con ultrasonido pélvico, papanicolaou y examen de orina. Se suma la consulta médica gratis y el total es $179, frente a $300 de precio regular.",
     includes: [
       "Ultrasonido pélvico",
       "Papanicolaou",
@@ -274,7 +274,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     alt: "Flyer de la promoción Chequeo de la Mujer con Ultrasonido por $179 en Clínica Hispana Nueva Salud Hammerly: ultrasonido pélvico, papanicolaou, examen de orina y consulta médica gratis.",
     titleEn: "Women's Checkup with Ultrasound",
     blurbEn:
-      "How long has it been since you checked your women's health? Complete checkup with a pelvic ultrasound, Pap smear and urine test, plus a free medical consultation, for only $179 (regular price $300).",
+      "A women's review on Hammerly Blvd with pelvic ultrasound, Pap smear and urine test. A free medical consultation is added and the total is $179, against a $300 regular price.",
     includesEn: [
       "Pelvic ultrasound",
       "Pap smear",
