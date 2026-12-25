@@ -21,90 +21,132 @@ import type { Locale } from "@/types";
 import { metaUnica } from "@/lib/meta-unica";
 // COPY local bilingüe (sin message keys), propio de esta landing.
 const COPY = {
-  es: {
-    metaTitle: "Clínica Hispana Sin Cita en Houston - Walk-in en Español",
-    metaDescription:
-      "Atención médica sin cita en Spring Branch, Houston, en español y sin seguro. Lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 5 PM.",
-    eyebrow: "Atención sin cita previa",
-    title: "Tu clínica hispana te atiende hoy, sin cita y en español",
-    subtitle:
-      "No necesitas agendar. Llega a Clínica Hispana Nueva Salud Hammerly cuando lo necesites: te recibimos con precios accesibles y sin necesidad de seguro, de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 5 PM.",
-    call: "Llamar ahora",
-    directions: "Cómo llegar",
-    benefitsTitle: "Por qué venir sin cita",
-    benefits: [
-      { title: "Sin cita previa", body: "Llega cuando puedas; te atendemos el mismo día." },
-      { title: "Sin seguro necesario", body: "Precios accesibles y transparentes para todos." },
-      { title: "100% en español", body: "Un equipo que te escucha y te explica en tu idioma." },
-      { title: "Todos los días", body: "Abierto de lunes a sábado, de 9 AM a 9 PM, y domingo, de 9 AM a 5 PM." },
-    ],
-    stepsTitle: "Cómo funciona",
-    steps: [
-      { n: "1", title: "Llega o llama", body: "Ven directamente o llámanos para avisar que vas en camino." },
-      { n: "2", title: "Te evaluamos", body: "Nuestro equipo médico te atiende en español el mismo día." },
-      { n: "3", title: "Recibes tu plan", body: "Diagnóstico, tratamiento y los siguientes pasos, claros." },
-    ],
-    faqTitle: "Preguntas frecuentes",
-    faqs: [
+  "es": {
+    "metaTitle": "Clínica Hispana Sin Cita en Houston - Walk-in en Español",
+    "metaDescription": "Atención médica sin cita en Spring Branch, Houston, en español y sin seguro. Lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 5 PM.",
+    "eyebrow": "Spring Branch · sin cita",
+    "title": "Consulta médica hoy mismo en Hammerly Blvd, sin agendar",
+    "subtitle": "En Clínica Hispana Nueva Salud Hammerly no trabajamos con lista de espera: entras, te anotas en recepción y pasas con el equipo médico. Horario: de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 5 PM. Tampoco pedimos seguro.",
+    "call": "Llamar ahora",
+    "directions": "Cómo llegar",
+    "benefitsTitle": "Lo que cambia al venir sin cita",
+    "benefits": [
       {
-        question: "¿De verdad no necesito cita?",
-        answer: "Correcto. Puedes llegar sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 5 PM.",
+        "title": "Entras y te anotas",
+        "body": "Sin llamadas previas ni formularios en línea."
       },
       {
-        question: "¿Atienden si no tengo seguro?",
-        answer: "Sí. No necesitas seguro médico; manejamos precios accesibles.",
+        "title": "Pagas la consulta, no un seguro",
+        "body": "Te decimos el costo antes de pasar."
       },
       {
-        question: "¿Qué servicios puedo recibir sin cita?",
-        answer:
-          "Consultas de medicina familiar, laboratorio, exámenes, tratamiento de infecciones y más.",
+        "title": "Te hablamos en español",
+        "body": "Desde la recepción hasta la explicación del tratamiento."
       },
+      {
+        "title": "Horario amplio",
+        "body": "Lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 5 PM."
+      }
     ],
-    finalTitle: "Estamos abiertos. Ven cuando nos necesites.",
-    finalBody: "8538 Hammerly Blvd Suite B, Houston, TX 77055",
+    "stepsTitle": "Tu visita en tres momentos",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Recepción",
+        "body": "Dinos qué te pasa y registramos tus datos en pocos minutos."
+      },
+      {
+        "n": "2",
+        "title": "Consulta",
+        "body": "Un médico de la clínica te revisa y resuelve tus dudas."
+      },
+      {
+        "n": "3",
+        "title": "Salida",
+        "body": "Te vas con indicaciones por escrito y, si hace falta, tu receta."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "question": "¿Puedo llegar sin haber llamado antes?",
+        "answer": "Sí. En Hammerly atendemos por orden de llegada de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 5 PM."
+      },
+      {
+        "question": "No tengo seguro médico, ¿me atienden?",
+        "answer": "Claro. La mayoría de nuestros pacientes paga su consulta directamente."
+      },
+      {
+        "question": "¿Para qué puedo ir sin cita?",
+        "answer": "Gripe, dolores, infecciones, chequeos, análisis de laboratorio y control de presión o azúcar, entre otros."
+      }
+    ],
+    "finalTitle": "La puerta está abierta en Spring Branch.",
+    "finalBody": "8538 Hammerly Blvd Suite B, Houston, TX 77055"
   },
-  en: {
-    metaTitle: "Hispanic Walk-in Clinic in Houston - No Appointment, Spanish",
-    metaDescription:
-      "Walk-in medical care in Spring Branch, Houston, in Spanish and with no insurance needed. Mon-Sat 9 AM to 9 PM, Sunday 9 AM to 5 PM.",
-    eyebrow: "Walk-ins welcome",
-    title: "Your Hispanic clinic sees you today—no appointment, in Spanish",
-    subtitle:
-      "No need to schedule. Come to Clínica Hispana Nueva Salud Hammerly whenever you need: we see you with affordable pricing and no insurance required, Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 5 PM.",
-    call: "Call now",
-    directions: "Get directions",
-    benefitsTitle: "Why walk in",
-    benefits: [
-      { title: "No appointment", body: "Come when you can; we see you the same day." },
-      { title: "No insurance needed", body: "Affordable, transparent pricing for everyone." },
-      { title: "100% in Spanish", body: "A team that listens and explains in your language." },
-      { title: "Every day", body: "Open Monday to Saturday, 9 AM to 9 PM, and Sunday, 9 AM to 5 PM." },
-    ],
-    stepsTitle: "How it works",
-    steps: [
-      { n: "1", title: "Walk in or call", body: "Come directly or call to let us know you're on the way." },
-      { n: "2", title: "We evaluate you", body: "Our medical team sees you in Spanish the same day." },
-      { n: "3", title: "Get your plan", body: "Clear diagnosis, treatment and next steps." },
-    ],
-    faqTitle: "Frequently asked questions",
-    faqs: [
+  "en": {
+    "metaTitle": "Hispanic Walk-in Clinic in Houston - No Appointment, Spanish",
+    "metaDescription": "Walk-in medical care in Spring Branch, Houston, in Spanish and with no insurance needed. Mon-Sat 9 AM to 9 PM, Sunday 9 AM to 5 PM.",
+    "eyebrow": "Spring Branch · walk-in",
+    "title": "See a provider today on Hammerly Blvd, nothing to schedule",
+    "subtitle": "Clínica Hispana Nueva Salud Hammerly keeps no waiting list: you come in, sign in at the front desk and see the medical team. Hours: Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 5 PM. Insurance is not requested.",
+    "call": "Call now",
+    "directions": "Get directions",
+    "benefitsTitle": "What changes when you walk in",
+    "benefits": [
       {
-        question: "Do I really not need an appointment?",
-        answer: "Correct. You can walk in Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 5 PM.",
+        "title": "Come in and sign in",
+        "body": "No calls ahead, no online forms."
       },
       {
-        question: "Do you see patients without insurance?",
-        answer: "Yes. You don't need insurance; we offer affordable pricing.",
+        "title": "Pay for the visit, not a plan",
+        "body": "You hear the cost before you go in."
       },
       {
-        question: "Which services can I get as a walk-in?",
-        answer:
-          "Family medicine visits, lab work, exams, infection treatment and more.",
+        "title": "We talk to you in Spanish",
+        "body": "From the front desk to the treatment explanation."
       },
+      {
+        "title": "Long hours",
+        "body": "Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 5 PM."
+      }
     ],
-    finalTitle: "We're open. Come whenever you need us.",
-    finalBody: "8538 Hammerly Blvd Suite B, Houston, TX 77055",
-  },
+    "stepsTitle": "Your visit in three moments",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Front desk",
+        "body": "Tell us what's wrong and we register you in a few minutes."
+      },
+      {
+        "n": "2",
+        "title": "Visit",
+        "body": "A clinic physician examines you and answers your questions."
+      },
+      {
+        "n": "3",
+        "title": "Checkout",
+        "body": "You leave with written instructions and a prescription if needed."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faqs": [
+      {
+        "question": "Can I show up without calling first?",
+        "answer": "Yes. At Hammerly we see patients in order of arrival Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 5 PM."
+      },
+      {
+        "question": "I have no health insurance. Will you see me?",
+        "answer": "Of course. Most of our patients pay for their visit directly."
+      },
+      {
+        "question": "What can I come in for?",
+        "answer": "Flu, aches, infections, checkups, lab tests and blood pressure or sugar follow-up, among others."
+      }
+    ],
+    "finalTitle": "The door is open in Spring Branch.",
+    "finalBody": "8538 Hammerly Blvd Suite B, Houston, TX 77055"
+  }
 } as const;
 
 const BENEFIT_ICONS = [DoorOpen, Wallet, HeartHandshake, Clock];
