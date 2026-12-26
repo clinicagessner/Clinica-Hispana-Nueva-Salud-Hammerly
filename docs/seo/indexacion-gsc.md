@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmai
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 176 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 176 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispananhammerly.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/walk-in  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/services/drenaje-abscesos  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananhammerly.com/en/walk-in  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananhammerly.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananhammerly.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananhammerly.com/services/sueros-vitaminados  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananhammerly.com/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-08 · 218 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-11-28 · 146 impr.
+- [x] https://www.clinicahispananhammerly.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/walk-in  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/services/drenaje-abscesos  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
+- [x] https://www.clinicahispananhammerly.com/en/walk-in  — cambiada 2026-12-25
+- [x] https://www.clinicahispananhammerly.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispananhammerly.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispananhammerly.com/services/sueros-vitaminados  — cambiada 2026-12-25
+- [x] https://www.clinicahispananhammerly.com/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-08 · 218 impr.
+- [x] https://www.clinicahispananhammerly.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-11-28 · 146 impr.
 
 ## Tanda 188
 
