@@ -12,18 +12,26 @@ Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmai
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 177  📨 ENVIADA 27/12/2026
+## Tanda 183 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)
 
-- [ ] https://www.clinicahispananhammerly.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-21 · indexada · 107 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-08 · 103 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 82 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-21 · 72 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-12-09 · indexada · pedida 2026-10-06 · 67 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-11-28 · indexada · 60 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-03 · 57 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-10-16 · 41 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-10-20 · 39 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-28 · 38 impr.
+- [ ] https://www.clinicahispananhammerly.com/services/farmacia  — cambiada 2026-12-28
+- [ ] https://www.clinicahispananhammerly.com/services/infecciones-urinarias  — cambiada 2026-12-28
+- [ ] https://www.clinicahispananhammerly.com/services/prueba-tuberculosis  — cambiada 2026-12-28
+- [ ] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-12-28
+- [ ] https://www.clinicahispananhammerly.com/services/vacunas  — cambiada 2026-12-28
+
+## Tanda 177  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
+
+- [x] https://www.clinicahispananhammerly.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-21 · indexada · 107 impr.
+- [x] https://www.clinicahispananhammerly.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-08 · 103 impr.
+- [x] https://www.clinicahispananhammerly.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 82 impr.
+- [x] https://www.clinicahispananhammerly.com/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-21 · 72 impr.
+- [x] https://www.clinicahispananhammerly.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-12-09 · indexada · pedida 2026-10-06 · 67 impr.
+- [x] https://www.clinicahispananhammerly.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-11-28 · indexada · 60 impr.
+- [x] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-03 · 57 impr.
+- [x] https://www.clinicahispananhammerly.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-10-16 · 41 impr.
+- [x] https://www.clinicahispananhammerly.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-10-20 · 39 impr.
+- [x] https://www.clinicahispananhammerly.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-28 · 38 impr.
 
 ## Tanda 178
 
