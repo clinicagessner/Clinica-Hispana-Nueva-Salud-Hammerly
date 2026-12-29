@@ -4,6 +4,27 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Letra provisional mientras cargan Bricolage Grotesque y Plus Jakarta Sans (src/fonts).
+   Arial con las medidas que ponía next/font/google, para que el texto no salte al llegar
+   la fuente. */
+@font-face {
+  font-family: "Bricolage Grotesque Fallback";
+  src: local("Arial");
+  ascent-override: 88.21%;
+  descent-override: 25.61%;
+  line-gap-override: 0%;
+  size-adjust: 105.43%;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans Fallback";
+  src: local("Arial");
+  ascent-override: 98.88%;
+  descent-override: 21.15%;
+  line-gap-override: 0%;
+  size-adjust: 104.98%;
+}
+
 /* ────────────────────────────────────────────────────────────
    Paleta de marca Clínica Hispana Nueva Salud Hammerly
    (derivada del logo: azul "Nueva Salud" + rojo "Clínica Hispana")
