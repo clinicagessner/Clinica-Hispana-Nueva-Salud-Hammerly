@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispananhammerly.com/`, cuenta **clinicahns4@gmai
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 183 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 28/12/2026
+## Tanda 183 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.clinicahispananhammerly.com/services/farmacia  — cambiada 2026-12-28
-- [ ] https://www.clinicahispananhammerly.com/services/infecciones-urinarias  — cambiada 2026-12-28
-- [ ] https://www.clinicahispananhammerly.com/services/prueba-tuberculosis  — cambiada 2026-12-28
-- [ ] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-12-28
-- [ ] https://www.clinicahispananhammerly.com/services/vacunas  — cambiada 2026-12-28
-- [ ] https://www.clinicahispananhammerly.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · 94 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-12-14 · indexada · pedida 2026-12-08 · 86 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · 47 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-11-06 · 37 impr.
-- [ ] https://www.clinicahispananhammerly.com/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-12-09 · 35 impr.
+- [x] https://www.clinicahispananhammerly.com/services/farmacia  — cambiada 2026-12-28
+- [x] https://www.clinicahispananhammerly.com/services/infecciones-urinarias  — cambiada 2026-12-28
+- [x] https://www.clinicahispananhammerly.com/services/prueba-tuberculosis  — cambiada 2026-12-28
+- [x] https://www.clinicahispananhammerly.com/services/salud-hombre  — cambiada 2026-12-28
+- [x] https://www.clinicahispananhammerly.com/services/vacunas  — cambiada 2026-12-28
+- [x] https://www.clinicahispananhammerly.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · 94 impr.
+- [x] https://www.clinicahispananhammerly.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-12-14 · indexada · pedida 2026-12-08 · 86 impr.
+- [x] https://www.clinicahispananhammerly.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · 47 impr.
+- [x] https://www.clinicahispananhammerly.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-11-06 · 37 impr.
+- [x] https://www.clinicahispananhammerly.com/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-12-09 · 35 impr.
 
 ## Tanda 184
 
