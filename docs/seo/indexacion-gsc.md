@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 184  📨 ENVIADA 30/12/2026
 
+- [ ] https://www.clinicahispananhammerly.com/blog/monoxido-carbono-calefactores-generadores-heladas-houston  — post nuevo 2026-12-30 (blog semanal)
+- [ ] https://www.clinicahispananhammerly.com/en/blog/monoxido-carbono-calefactores-generadores-heladas-houston  — post nuevo 2026-12-30 (blog semanal)
 - [ ] https://www.clinicahispananhammerly.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-06 · 27 impr.
 - [ ] https://www.clinicahispananhammerly.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-10-16 · 22 impr.
 - [ ] https://www.clinicahispananhammerly.com/blog  — cambiada 2026-12-24 · rastreada 2026-12-07 · indexada · pedida 2026-12-06 · 6 impr.
@@ -23,8 +25,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananhammerly.com/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.clinicahispananhammerly.com/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.clinicahispananhammerly.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-09-20 · indexada · pedida 2026-12-10 · 17 impr.
-- [ ] https://www.clinicahispananhammerly.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-10-11 · indexada · pedida 2026-10-21 · 13 impr.
-- [ ] https://www.clinicahispananhammerly.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-10-05 · indexada · pedida 2026-11-03 · 11 impr.
+## Tanda 188 — cambios del 2026-12-30 (devueltas de la tanda enviada el 30/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinicahispananhammerly.com/en/services/drenaje-abscesos  — cambiada 2026-12-30
+- [ ] https://www.clinicahispananhammerly.com/en/services/sueros-vitaminados  — cambiada 2026-12-30
 
 ## Tanda 185
 
