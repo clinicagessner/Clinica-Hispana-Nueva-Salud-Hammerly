@@ -29,6 +29,12 @@ export const SITE_CONFIG = {
     "Clínica hispana sin cita en Spring Branch, Houston: medicina familiar, ginecología, laboratorio y examen de inmigración en español. Sin seguro médico.",
   descriptionEn:
     "Hispanic walk-in clinic in Spring Branch, Houston: family medicine, gynecology, lab work and immigration exams in Spanish. No insurance needed.",
+  // Solo meta description, og y twitter de la portada. Avisa de que el I-693 está
+  // en pausa (`I693_PAUSADO` en pausas.ts): al reanudarlo, quitar el aviso de aquí.
+  homeDescription:
+    "Clínica hispana sin cita en Spring Branch, Houston, en español y sin seguro: medicina familiar, ginecología, laboratorio y examen de inmigración (en pausa).",
+  homeDescriptionEn:
+    "Hispanic walk-in clinic in Spring Branch, Houston: care in Spanish, no insurance needed. Family medicine, gynecology, lab and immigration exams (paused).",
   baseUrl: SITE_URL,
   locale: "es-MX",
   logoUrl: "/logo-nueva-salud.webp",
