@@ -24,17 +24,20 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const isEn = locale === "en";
+  const description = isEn
+    ? SITE_CONFIG.homeDescriptionEn
+    : SITE_CONFIG.homeDescription;
   return {
     // Página de marca: el nombre completo va al principio y se salta el
     // template global para no repetir "Nueva Salud Hammerly".
     title: {
       absolute: `${SITE_CONFIG.name} | Spring Branch`,
     },
-    description: isEn ? SITE_CONFIG.descriptionEn : SITE_CONFIG.description,
+    description,
     alternates: buildAlternates("/", locale as Locale),
     ...buildSocial({
       title: `${SITE_CONFIG.name} | Spring Branch`,
-      description: isEn ? SITE_CONFIG.descriptionEn : SITE_CONFIG.description,
+      description,
       path: "/",
       locale: locale as Locale,
     }),
